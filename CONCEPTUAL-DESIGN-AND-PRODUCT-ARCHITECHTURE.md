@@ -16,10 +16,15 @@
 
 ## 2.2 FUNCTION TREE
 
+![Screenshot (375)](https://user-images.githubusercontent.com/83577917/119385089-47046300-bce3-11eb-8952-64da18e553d0.png)
 
+## 2.3 SUB SYSTEMS IDENTIFIED
 
+1) Storing unit
+2) Launching unit
+3) Notification unit 
 
-
+## 2.4 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 										
 ![Screenshot (373)](https://user-images.githubusercontent.com/83577917/119384411-4c14e280-bce2-11eb-930d-1ad6f55c33e5.png)
 
