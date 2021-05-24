@@ -1,3 +1,22 @@
+list of all identified functions
+|SL NO|FUNCTIONS|
+|-----|---------|
+|01|Store the ball|
+|02|Sence the ball|
+|03|Notify when ball stored|
+|04|Set the desired angle|
+|05|Launch the ball|
+|06|Notify when ball launched|
+|07|Provide time gap for next ball|
+|08|Detect the speed of ball|
+|09|Varying speed of ball|
+|10|Machine is movable|
+|11|Provide notice when  machine is OFF or ON|
+
+
+
+
+
 										
 										
 										
@@ -8,3 +27,16 @@
 |**Sense the ball**|![](https://images-na.ssl-images-amazon.com/images/I/411Vi6amGwL.jpg)Proximity senser|![](https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-5.jpg)IR senser|![](https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-6.jpg)Ultrasonic senser|![](https://qph.fs.quoracdn.net/main-qimg-8efc5f35ae36b73f217e9ac75df38a6a.webp)Photocell light detector|
 |**Varying the speed**|![](https://cdn.shopify.com/s/files/1/1148/4670/products/New_20feather_202.jpg?v=1467025168)Adustable speed drive|![](https://lh3.googleusercontent.com/proxy/KUv9LkKsLQM3mcgEHYiDXEXo3aksputv8rvlJN_7vobQcadCIjyhszawLVKuEUxk5zpvF1FaK9gtGa1jR5W4o5LgSuspo613rdg)Varying speed drive|![](https://upload.wikimedia.org/wikipedia/commons/2/2e/KIMO_TRA_U2_mL_Gruppe.jpg)Motor drive|![](https://www.elprocus.com/wp-content/uploads/2014/03/112.jpg)Dc motor speed control|
 |**Notification**|			|		|		|	         |
+
+
+
+
+
+
+
+
+
+
+
+
+
