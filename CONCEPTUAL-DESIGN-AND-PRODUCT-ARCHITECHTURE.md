@@ -20,7 +20,7 @@
 
 ## 2.3 FUNCTIONAL CLUSTERING 
 
-
+![Screenshot (399)](https://user-images.githubusercontent.com/83577917/119470515-0ac61680-bd66-11eb-831a-31c197bb4e3a.png)
 
 ## 2.4 SUB SYSTEMS IDENTIFIED
 
@@ -31,6 +31,9 @@
 ## 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 										
 ![Screenshot (373)](https://user-images.githubusercontent.com/83577917/119384411-4c14e280-bce2-11eb-930d-1ad6f55c33e5.png)
+
+## 2.6 CONCEPT GENERATION
+
 
 
 
