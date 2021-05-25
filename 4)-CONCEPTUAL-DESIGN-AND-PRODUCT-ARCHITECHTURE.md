@@ -34,8 +34,15 @@
 
 ## 2.6 CONCEPT GENERATION
 
+### 2.6.1 CONCEPT-1
 
+ ![WhatsApp Image 2021-05-25 at 1 51 42 PM](https://user-images.githubusercontent.com/83577917/119481686-9fce0d00-bd70-11eb-9b11-8d11f3f800ac.jpeg)
 
+### 2.6.2 CONCEPT-2
+
+![WhatsApp Image 2021-05-25 at 1 45 32 PM](https://user-images.githubusercontent.com/83577917/119481733-aeb4bf80-bd70-11eb-8aad-912884bbcf0b.jpeg)
+
+### 2.6.3 CONCEPT-3
 
 
 
