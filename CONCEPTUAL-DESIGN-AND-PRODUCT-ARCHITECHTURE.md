@@ -16,7 +16,7 @@
 
 ## 2.2 FUNCTION TREE
 
-![Screenshot (375)](https://user-images.githubusercontent.com/83577917/119385089-47046300-bce3-11eb-8952-64da18e553d0.png)
+![Screenshot (377)](https://user-images.githubusercontent.com/83577917/119425444-04fc1100-bd25-11eb-8d22-3a7def1884bd.png)
 
 ## 2.3 SUB SYSTEMS IDENTIFIED
 
