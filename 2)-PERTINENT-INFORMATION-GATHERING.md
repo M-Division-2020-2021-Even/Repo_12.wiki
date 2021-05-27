@@ -77,14 +77,14 @@ iii)  PROJECTILE  LAUNCHER
 
 |SI.NO|NAME OF COMPONENTS AND SUB-COMPONETS|IMAGE|
 |-----|------------------------------------|-----|
-|1|Motor Mountings|![](![1 00](https://user-images.githubusercontent.com/83577917/119851802-588c7b80-bf2c-11eb-9482-0bcd4fa7929f.png))|
-|2|PMDC Motor|![](![2 00](https://user-images.githubusercontent.com/83577917/119851820-5de9c600-bf2c-11eb-8953-354683fc2dc9.png))|
-|3|Ball feeders|![](![3 00](https://user-images.githubusercontent.com/83577917/119851840-63471080-bf2c-11eb-9672-406b5b12761a.jpg))|
-|4|Launching Wheels|![](![4 00](https://user-images.githubusercontent.com/83577917/119851856-67732e00-bf2c-11eb-859e-d7c743efbd33.jpg))|
-|5|Synchronous belt wheel||
-|6|Motor speed controller||
-|7|Rubber foot pads||
-|8|Final Assembly||
+|1|Motor Mountings|![1 00](https://user-images.githubusercontent.com/83577917/119851802-588c7b80-bf2c-11eb-9482-0bcd4fa7929f.png)|
+|2|PMDC Motor|![2 00](https://user-images.githubusercontent.com/83577917/119851820-5de9c600-bf2c-11eb-8953-354683fc2dc9.png)|
+|3|Ball feeders|![3 00](https://user-images.githubusercontent.com/83577917/119851840-63471080-bf2c-11eb-9672-406b5b12761a.jpg)|
+|4|Launching Wheels|![4 00](https://user-images.githubusercontent.com/83577917/119851856-67732e00-bf2c-11eb-859e-d7c743efbd33.jpg)|
+|5|Synchronous belt wheel|![6 00](https://user-images.githubusercontent.com/83577917/119851865-6a6e1e80-bf2c-11eb-8fc5-001cb07fb394.jpg)|
+|6|Motor speed controller|![7 00](https://user-images.githubusercontent.com/83577917/119851879-6e01a580-bf2c-11eb-86a6-a5229d84856a.jpg)|
+|7|Rubber foot pads|![8 00](https://user-images.githubusercontent.com/83577917/119851911-75c14a00-bf2c-11eb-8392-1a953edab83d.jpg)|
+|8|Final Assembly|![download 1](https://user-images.githubusercontent.com/83577917/119854981-2c262e80-bf2f-11eb-968b-c1f95bff6996.jpg)|
 
 
 I.	Motor Mountings:
