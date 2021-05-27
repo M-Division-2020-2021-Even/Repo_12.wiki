@@ -186,53 +186,7 @@ Table 1 Information Collected by various sources
 
 
 ## 6) What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-
-
-![](https://i.pinimg.com/originals/52/bf/b0/52bfb0c4ea2e489c63e67b9b569de7af.jpg)
-
- 
-Now we're going to wire up the motors and battery pack, and add a switch. We want to make the motors spin in the right direction so that they will grab the plane and fling it forwards. The motor will spin clockwise if the battery is connected one way, and it will spin anticlockwise if connected the other way. Follow these six steps carefully one by one. 
-
-### Test which way we need wire the first motor: 
-•	Hold the launcher upside down, with the motors facing you and the battery holder towards the bottom, like it is in the picture. 
-
-•	Hook the wires from the battery holder up to the tabs on the bottom of the left motor so that it spins anticlockwise. See the orange arrows in the picture. 
-
-•	Take note of which wire you connected to which tab to get it to spin anticlockwise.
- 
-•	Note the tab you connected the red wire to as positive, or +. 
-
-•	Note the tab you connected the black wire to as negative, or -.
-
-### Test which way we need to wire the second motor: 
-•	We want the right motor to spin clockwise. Check the picture. 
-
-•	Again, take note of which terminal needs to be negative and which needs to be positive. 
-
-### Wiring the motors together — negative terminals: 
-•	Leave the black (negative) wire attached to the motor on the right. 
-
-•	Disconnect the red (positive) wire. 
-
-•	Connect the negative terminals of the motors with a length of wire. 
-
-
-### Wiring the motors together — positive terminals: 
-•	Get another piece of hook up wire and connect the positive terminals of the motors together. 
-
-### Adding the switch: 
-•	Decide where you want to put the switch; we're just gluing it onto the bottom of the battery back.
- 
-•	Cut the red wire so that you can attach one end to the centre pin of the switch. 
-
-•	Glue the switch in position. 
-
-### Wiring the switch: 
-•	Connect the red wire from the battery pack to the centre pin of the switch. 
-
-•	Use the piece of red wire that you just cut off to connect one of the side pins on the switch to one of the positive motor terminals. 
-
-•	Note that the switch pictured has two rows of three tabs. We are ignoring one of the rows. Your switch might only have one row, or maybe even just two tabs.
+1) ![](![](![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FI%2F71zIo-kniLL._SL1500_.jpg&imgrefurl=https%3A%2F%2Fwww.amazon.in%2FSareen-Sports-Mechanical-Cricket-Bowling%2Fdp%2FB0842SD8FV&tbnid=4UjeIGO7IKZ9dM&vet=12ahUKEwjao9PbhurwAhVBFLcAHaeOApQQMygJegUIARDZAQ..i&docid=2PUvF_OU3gzbeM&w=1500&h=1500&q=cricket%20ball%20launcher&ved=2ahUKEwjao9PbhurwAhVBFLcAHaeOApQQMygJegUIARDZAQ)))
  
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
