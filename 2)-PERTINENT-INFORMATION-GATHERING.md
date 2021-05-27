@@ -222,15 +222,23 @@ Advanced digital operations
 Easy to install
 
 Highly portable
-
 SOURCE:
 http://www.bola.co.uk/
+
+
+
 3)
 ![](https://5.imimg.com/data5/QZ/NJ/IN/SELLER-5257771/tennis-ball-throwing-machine-250x250.jpeg)
 
 Most of the space in the machine is a hopper that contains the balls. At the bottom of the hopper, near the front, is a rotor with space for six balls. The balls slot into the spaces on the rotor by gravity, which then takes them into the innards of the mechanism. The rotor passes over a trap-door, which the ball opens with its weight, falling into a small chamber.
 
 A pump is used to provide a flow of air into the chamber that the ball drops into. The airflow pushes the ball along the chamber to rubber ring, or gasket, known as a "restrictor". The restrictor has a hole through it that is sightly smaller than the ball, which the ball presses up against. This seals the hole, so air pressure builds up in the chamber. When the pressure is so great that the restrictor can no longer hold it, the ball bursts through, out of the main body of the machine and into an external tube, which guides it upwards and releases it at the height of a bowler's arm.
+
+SOURCE:
+https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-notch-cricket-ball-throwers-to-sharpen-your-batting-skills/articleshow/77741837.cms
+
+
+
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
 ### * TENNIS BALL LAUNCHER
