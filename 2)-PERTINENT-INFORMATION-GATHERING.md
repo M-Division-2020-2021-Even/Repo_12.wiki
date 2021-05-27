@@ -77,14 +77,16 @@ iii)  PROJECTILE  LAUNCHER
 
 |SI.NO|NAME OF COMPONENTS AND SUB-COMPONETS|IMAGE|
 |-----|------------------------------------|-----|
-|1|Motor Mountings||
-|2|PMDC Motor||
-|3|Ball feeders||
-|4|Launching Wheels||
+|1|Motor Mountings|![](![1 00](https://user-images.githubusercontent.com/83577917/119851802-588c7b80-bf2c-11eb-9482-0bcd4fa7929f.png))|
+|2|PMDC Motor|![](![2 00](https://user-images.githubusercontent.com/83577917/119851820-5de9c600-bf2c-11eb-8953-354683fc2dc9.png))|
+|3|Ball feeders|![](![3 00](https://user-images.githubusercontent.com/83577917/119851840-63471080-bf2c-11eb-9672-406b5b12761a.jpg))|
+|4|Launching Wheels|![](![4 00](https://user-images.githubusercontent.com/83577917/119851856-67732e00-bf2c-11eb-859e-d7c743efbd33.jpg))|
 |5|Synchronous belt wheel||
 |6|Motor speed controller||
 |7|Rubber foot pads||
 |8|Final Assembly||
+
+
 I.	Motor Mountings:
 
 ![](https://web.stanford.edu/class/me210/reports/w19/10/uploads/1/2/4/7/124791425/labeled-cad-diagram_orig.png)
