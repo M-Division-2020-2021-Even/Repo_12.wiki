@@ -1,4 +1,4 @@
-# NEED STATEMENT : CRICKET LAUNCHING LAUNCHING DEVICE
+# NEED STATEMENT : CRICKET BALL LAUNCHING DEVICE
 
 ## 1) What kind of information sources are to be searched? 
 
