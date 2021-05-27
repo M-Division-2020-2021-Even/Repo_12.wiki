@@ -205,7 +205,19 @@ This is a bowling machine is a device which enables a batsman to practice (usual
 There are a number of different types of bowling machine available to cricket coaches, each quite different in the ways they achieve the required delivery, though most allow the use of remote control, so that a coach can be closer to a batsman when the stroke is played.
 
 2) 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgh8t1mBgg-j7yZR3Hu8mjg-CnHcyQ16rNw&usqp=CAU)
 
+Easy to operate
+
+Sensor driven wheels
+
+Electronic Line/Length change mechanism
+
+Advanced digital operations
+
+Easy to install
+
+Highly portable
 
 
 
