@@ -74,7 +74,17 @@ iii)  PROJECTILE  LAUNCHER
  
  
 ## 4) What all components & sub-components do you feel are needed for your project?
- 
+
+|SI.NO|NAME OF COMPONENTS AND SUB-COMPONETS|IMAGE|
+|-----|------------------------------------|-----|
+|1|Motor Mountings||
+|2|PMDC Motor||
+|3|Ball feeders||
+|4|Launching Wheels||
+|5|Synchronous belt wheel||
+|6|Motor speed controller||
+|7|Rubber foot pads||
+|8|Final Assembly||
 I.	Motor Mountings:
 
 ![](https://web.stanford.edu/class/me210/reports/w19/10/uploads/1/2/4/7/124791425/labeled-cad-diagram_orig.png)
