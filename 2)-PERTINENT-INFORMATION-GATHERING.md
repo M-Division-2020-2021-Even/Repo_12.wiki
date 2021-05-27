@@ -186,8 +186,14 @@ Table 1 Information Collected by various sources
 
 
 ## 6) What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-1) ![](![](![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FI%2F71zIo-kniLL._SL1500_.jpg&imgrefurl=https%3A%2F%2Fwww.amazon.in%2FSareen-Sports-Mechanical-Cricket-Bowling%2Fdp%2FB0842SD8FV&tbnid=4UjeIGO7IKZ9dM&vet=12ahUKEwjao9PbhurwAhVBFLcAHaeOApQQMygJegUIARDZAQ..i&docid=2PUvF_OU3gzbeM&w=1500&h=1500&q=cricket%20ball%20launcher&ved=2ahUKEwjao9PbhurwAhVBFLcAHaeOApQQMygJegUIARDZAQ)))
- 
+1) 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HIU8QCayms04Ol0MxfKm63k3WTUBsHTy8w&usqp=CAU)
+
+This is a bowling machine is a device which enables a batsman to practice (usually in the nets) and to hone specific skills through repetition of the ball being bowled at a certain length, line and speed. It can also be used when there is no-one available to bowl, or no one of the desired style or standard.
+There are a number of different types of bowling machine available to cricket coaches, each quite different in the ways they achieve the required delivery, though most allow the use of remote control, so that a coach can be closer to a batsman when the stroke is played.
+
+2) 
+
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
 ### * TENNIS BALL LAUNCHER
