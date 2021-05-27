@@ -15,7 +15,7 @@
 |9.|How much should the machine weight?|The machine should not weigh more than 3 kg and it should be easy to carry|Constraint|
 |10.|How many balls should be thrown per min?|It should be able to throw 8-10 balls per minute|Constraint|
 |11.|What should be the size of the machine?|The size should not be more than 2ft in length, 2ft in breadth and 6ft in height|Constraint|
-|12.|Should the machine be user/eco-friendly?|Yes, the machine should be user/eco-friendly|function|
+|12.|Should the machine be user/eco-friendly?|Yes, the machine should be user/eco-friendly|Function|
 |13.|What should be the weight and diameter of the ball?|Weight of ball should be 56.0-59.4 g and diameter should be 7.5 cm|Constraint|
 |14.|Is there any time gap between the successive launches?|Yes, after launching a ball the machine holds the next ball for a while, so there is a time gap|Function|
 |15.|Should the device be operated indoor or outdoor or both?|The device should be operated in both outdoor and indoor conditions|Objective|
