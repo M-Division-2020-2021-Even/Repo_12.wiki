@@ -273,16 +273,16 @@ A unique pneumatic launching system provides excellent repeatability at angles b
 
 ### 8) Calculate cost estimation for the existing solution.
 
-|SL.NO|Name|Image|Cost|
-|-----|----|-----|----|
-|1|Motor Mountings|![](https://web.stanford.edu/class/me210/reports/w19/10/uploads/1/2/4/7/124791425/labeled-cad-diagram_orig.png)|Rs 600|
-|2|PMDC Motor|![](https://1.bp.blogspot.com/-wWd9mF8DIvQ/XjMB1UfqNYI/AAAAAAAAPEc/zvUaryl1Xs0S0sDmh-FYTKhZUmMVUrL5gCLcBGAsYHQ/s1600/motor%2Bmagnet%2Bpermanen%2B1.PNG)|Rs 1200|
-|3|Ball feeders|![](https://im01.itaiwantrade.com/658f368b-3e41-4e25-8502-c336dc1adb4d/J-S-180.jpg)|Rs 800|
-|4|Launching Wheels|![](https://www.sanatbazar.com/tech/media/k2/items/cache/2cebfdae7a8ea5d691033c085990a9d4_XL.jpg)|Rs 900|
-|5|Screws|![](https://5.imimg.com/data5/FW/GI/VY/SELLER-18255593/socket-head-cap-screw-din-912-iso-4762-500x500.png)|Rs 400|
-|6|Synchronous belt wheel|![](https://qphs.fs.quoracdn.net/main-qimg-c1700cf14dccf36f1192140e01295bee)|Rs 400|
-|7|Motor speed controller|![](https://i.ytimg.com/vi/MUTtUhVNtsQ/maxresdefault.jpg)|Rs 600|
-|8|Rubber foot pads|![](https://www.sanatbazar.com/tech/images/mechanic/F15TOJ5IDECXEVW.MEDIUM.jpg)|Rs 300|
-| |TOTAL||= Rs 5200|
+|SL.NO|Name|Cost|
+|-----|----|----|
+|1|Motor Mountings|Rs 600|
+|2|PMDC Motor|Rs 1200|
+|3|Ball feeders|Rs 800|
+|4|Launching Wheels|Rs 900|
+|5|Screws|Rs 400|
+|6|Synchronous belt wheel|Rs 400|
+|7|Motor speed controller|Rs 600|
+|8|Rubber foot pads|Rs 300|
+| |TOTAL|= Rs 5200|
 
 
