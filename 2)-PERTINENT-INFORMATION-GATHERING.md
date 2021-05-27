@@ -86,100 +86,6 @@ iii)  PROJECTILE  LAUNCHER
 |7|Rubber foot pads|![8 00](https://user-images.githubusercontent.com/83577917/119851911-75c14a00-bf2c-11eb-8392-1a953edab83d.jpg)|
 |8|Final Assembly|![download 1](https://user-images.githubusercontent.com/83577917/119854981-2c262e80-bf2f-11eb-968b-c1f95bff6996.jpg)|
 
-
-I.	Motor Mountings:
-
-![](https://web.stanford.edu/class/me210/reports/w19/10/uploads/1/2/4/7/124791425/labeled-cad-diagram_orig.png)
-    
-   The cricket bowling machine consists of two induction motors in which one rotates in anticlockwise and the other in clockwise direction. The gap between the wheels should be slightly less than the diameter of the ball to be thrown. A valve is welded and placed in between the two motors. 
-
-
-
-
-II.	PMDC Motor:
-                                 
- ![](https://1.bp.blogspot.com/-wWd9mF8DIvQ/XjMB1UfqNYI/AAAAAAAAPEc/zvUaryl1Xs0S0sDmh-FYTKhZUmMVUrL5gCLcBGAsYHQ/s1600/motor%2Bmagnet%2Bpermanen%2B1.PNG)
-
-Working Principle of Permanent Magnet DC Motor or PMDC:
-                 A Permanent Magnet DC motor (PMDC motor) is a type of DC motor that uses a permanent magnet to create the magnetic field required for the operation of a DC motor. Thus, permanent magnet DC motor is used where there is no need to control the speed of the motor (which is usually done by controlling the magnetic field). 
-	
-* The advantages and disadvantages of the PMDC motor include the following. 
- 
-•	The size of these motors is smaller 
-
-•	These motors are cheaper 
-
-•	These motors do not need field windings, and they don’t have the copper losses in the field circuit. 
-
-•	The major drawback of this motor is, the generating capacity of working flux within the air gap is limited. But, due to the expansion of some latest magnetic material such as Samarium Cobalt & Neodymium Iron Boron, this trouble has been determined to some level. 
- 
- 
- 
-
-III.	Ball feeders: 
-        
- ![](https://im01.itaiwantrade.com/658f368b-3e41-4e25-8502-c336dc1adb4d/J-S-180.jpg)
-    
- Ball feeders rely on the mechanical behavior of a part, such that when gently shaken down a conveyor chute that is shaped to fit the part, they will gradually be shaken so that they are all aligned. They thus leave the feeder's conveyor one-by-one, all in the same orientation. This conveyor then leads directly to the following assembly or packing machine.
- Orientation relies on the shape and mechanical behaviour of an object, particular the position of its canter of mass in relation to its Centre of volume. It thus works well for parts such as machine screws, with rotational symmetry and a clear asymmetry to one heavy end. It does not work for entirely symmetrical shapes, or where orientation depends on a feature such as colour. The ramps within a bowl feeder are specifically designed for each part, although the core mechanism is re-used across different parts. 
-
-
- 
-
-IV.	Launching Wheels: 
-
-             
- ![](https://www.sanatbazar.com/tech/media/k2/items/cache/2cebfdae7a8ea5d691033c085990a9d4_XL.jpg)
-
-There are two of this part that are identical in size and shape, and these will be used to develop the final compression of the paper ball, as well as launching the projectile. They are shaped with a concave profile to facilitate to the paper being transformed into a tight circular projectile. The top wheel will run at a slightly lower speed to impart backspin to the projectile, which will increase the distance of each throw. These wheels will likely undergo at least a few minor changes, as the speed and final radius desired of the paper ball is still open to change. 
-               The exterior of these wheels will need to be covered in a rubber material to allow the wheels to grip the paper and pull the paper ball into the launching zone, in combination with the guided slide. These wheels will also be 3D printed, as finding the correct wheels online with the correct concavity proved to be impossible. They will also be made from ABS plastic, as it is cheap and strong enough to reliable compress the paper ball. The rubber material that will coat the exterior is currently not determined, but it should be simple enough to wrap bands about the wheel radius, or apply an adhesive rubber material. 
- 
-
-V.	Screws: 
-
-![](https://5.imimg.com/data5/FW/GI/VY/SELLER-18255593/socket-head-cap-screw-din-912-iso-4762-500x500.png)
-                
-
-This is a representative screw that will be used on the launching sub-assembly to hold everything in place. The motors will be mounted to the mounting bracket with 4 screws each, and the guided slide will be mounted to the bracket with two screws on each side. The screws will likely be #10-32 size, but this may need to be adjusted for the motor to accommodate whatever size the mounting holes on the final motor will be. 
- 
-VI.	Synchronous belt wheel: 
-
-   ![](https://qphs.fs.quoracdn.net/main-qimg-c1700cf14dccf36f1192140e01295bee)                  
-             
-  The efficiency of standard V-belts will decrease over time from a peak of 95– 98% to less than 93% due to ageing and failure to adjust the belt tension. Cogged belts have a greatly reduced bending resistance compared to standard V-belts and can be used on the same pulleys as equivalent V-belts. They also need less maintenance, run cooler, last longer and are around 2% more efficient than standard V-belts  Synchronous belts are another alternative to standard V-belts, i.e., they are more efficient and retain their efficiency for longer, but they may not be suitable for all applications due to noise and a low tolerance for shock loading. 
- 
-
-
-VII.	Installation of circuit system:
-
-![](https://www.sr-research.com/wp-content/uploads/2019/12/battery-box-wires-fmri-eye-tracking-1.jpg)
-                                               
- Wiring systems in a single-family home or duplex, for example, are simple, with relatively low power requirements, infrequent changes to the building structure and layout, usually with dry, moderate temperature and non-corrosive environmental conditions. In a light commercial environment, more frequent wiring changes can be expected, large apparatus may be installed and special conditions of heat or moisture may apply. Wires and cables are rated by the circuit voltage, temperature rating and environmental conditions (moisture, sunlight, oil, chemicals) in which they can be used.A wire or cable has a voltage (to neutral) rating and a maximum conductor surface temperature rating. The amount of current a cable or wire can safely carry depends on the installation conditions. 
- 
-VIII.	Motor speed controller: 
-
-![](https://i.ytimg.com/vi/MUTtUhVNtsQ/maxresdefault.jpg)
-
-Motor controllers are used with both direct current and alternating current motors. A controller includes means to connect the motor to the electrical power supply, and may also include overload protection for the motor, and over-current protection for the motor and wiring. A motor controller may also supervise the motor's field circuit, or detect conditions such as low supply voltage, incorrect polarity or incorrect phase sequence, or high motor temperature. Some motor controllers limit the inrush starting current, allowing the motor to accelerate itself and connected mechanical load more slowly than a direct connection. Motor controllers may be manual, requiring an operator to sequence a starting switch through steps to accelerate the load, or may be fully automatic, using internal timers or current sensors to accelerate the motor. 
- 
-
-
-
-
-IX.	Rubber foot pads: 
-                                       
-![](https://www.sanatbazar.com/tech/images/mechanic/F15TOJ5IDECXEVW.MEDIUM.jpg)                                     
-
-These self-adhesive rubber feet can be used for all sorts of applications. Use them as replacement rubber feet for your gadgets such as laptop rubber stick on feet, rubber tripod feet or speaker feet. We offer variations that work well as cabinet door bumpers or drawer bumpers to stop doors banging when closed. These self-adhesive rubber feet are made from 100% polyurethane which outperforms other materials like felt, foam, silicone or plastics. polyurethane does not contain any fillers, oils or plasticizers and thus these rubber feet will not stain or scratch any surface. 
-The high-performance adhesive backing has a “quick peel” lining for effortless application. sticky feet can be used to protect surfaces against slamming, scuffing, vibration and noise. 
-
-
-X.	Final Assembly:
-
-![](https://www.mornlift.com/wp-content/uploads/2019/01/customization-cargo.jpg)
-
-First the wheels are mounted on the shaft and fastened to it by making use of the bolts and flange plates which was previously welded to the shaft. The two bearings are mounted on each of the shafts and fitted using by welding on both ends of the shafts. The wheel-bearing sub-assemblies are fixed to the upper frame through the bolts and welding to reduce the noise and vibration.  Finally, the shafts coming out of the outer frame are coupled with the motor shafts using flange plate couplings. Now wheels are fixed at the upper frame in vertically one above the other to facilitate its movement. The machine will be able to generate different patterns of bowling by changing the speed of each motor. Analog sensor is used to get speed of motor and ball. The microcontrollers get the data from analogue sensor and monitor the data on LCD display. Battery is used to power supply. The metal–oxide– semiconductor field- effect transistor is a transistor used for amplifying or switching electronic signals. 
-
 YOUTUBE:  https://www.youtube.com/watch?v=43UVNi1CgFs&t=6s
 
 ## 5)  Make sure that the information you collect are recent enough.
@@ -188,14 +94,14 @@ Table 1 Information Collected by various sources
 
 |SL.NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 |-----|------------------------|--------------------------------------|-----|
-|1.|DC motors|We want to make the motors spin in the right direction so that they will grab the plane and fling it forwards.|https://www.instructables.com/LETS-MAKE-a-PAPER-PLANE-LAUNCHER/|
-|2.|2X pulleys and 2X rubber tyres for wheels.|The launcher uses two wheels with grippy rubber tyres, both spinning very fast in opposite directions. The left one spins anticlockwise, and the right one spins clockwise.|https://www.instructables.com/LETS-MAKE-a-PAPER-PLANE-LAUNCHER/|  
-|3.|2X adaptors to fit wheels to motor shaft|To fit our particular wheels snugly onto the shafts of our motors, we made a little adaptor (also known as a shim) from an iron-on bead.|https://www.instructables.com/LETS-MAKE-a-PAPER-PLANE-LAUNCHER/| 
-|4.|2X 7cm lengths of split bamboo|note that the length of this piece of bamboo depends on the diameter of your wheels.| 	https://www.instructables.com/LETS-MAKE-a-PAPER-PLANE-LAUNCHER/ 
-
-
-
-
+|1.|Motor Mountings|Motor Mountings is necessary for proper motor installation and mounting position is essential in obtaining top-quality operation, efficient performance, and maximum reliability|http://www.drivesandautomation.co.uk/useful-information/motor-mounting-codes/|
+|2.|PMDC Motor|PMDC Motor is a permanent magnet DC motor, the armature is placed inside the magnetic field of a permanent magnet; the armature rotates in the direction of the generated force|https://www.electrical4u.com/permanent-magnet-dc-motor-or-pmdc-motor/|  
+|3.|Ball feeders|Bowl feeders work by aligning small parts and components and feeding them into a production line for further packaging or processing|https://www.eaminc.com/blog/how-vibratory-bowl-feeders-work/| 
+|4.|Launching Wheels|There are two of this part that are identical in size and shape, and these will be used to develop the final compression paper, as well as launching the ball|https://zenodo.org/record/3505408/files/Design%20and%20Fabrication%20of%20Cricket%20Ball%20Launching%20Machine.pdf?download=1|
+|5|Synchronous belt wheel|Synchronous belts transmit power via positive engagement between profiled teeth on the belt and pulley. Although this tooth engagement prevents the belt from ratcheting|https://www.linearmotiontips.com/when-do-synchronous-belts-need-flanged-pulleys/|
+|6|Motor speed controller|Motor speed controllers are electronic devices that control motor speed. They take a signal for the needed speed and drive a motor to that speed|https://www.globalspec.com/learnmore/motion_controls/motor_controls_drives/motor_speed_controllers|
+|7|Rubber foot pads|The rubber pads is used for protecting the surface and, used to reduce the chances of slipping and are self-adhesive|https://www.iksonic.com/shop/rubber-pad/foot-pad/rubber-leveler-feet-furniture-adjustable-feet-bolt-oem/|
+|8|Final Assembly|A final assembly is the last stage in the manufacturing process, the point where the components of a product are put together|https://www.wise-geek.com/what-is-a-final-assembly.htm|
 
 ## 6) What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 1) 
