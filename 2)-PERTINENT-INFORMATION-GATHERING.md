@@ -48,7 +48,9 @@ iii)  PROJECTILE  LAUNCHER
  
  The Projectile Launcher is used to investigate important concepts in two- dimensional kinematics. A steel ball placed in the launch barrel can be projected for different launch velocities and launch angles. ... Upon setting the desired angle and range, the hand pump is then used to pressurize the system. 
   
-![](https://sites.google.com/a/hightechhigh.org/sabrina-garibay/_/rsrc/1339609495037/freshman/math-physics/projects/projectile-launcher/ogre-catapult-picture.jpg?height=320&width=260)
+
+![](![wood](https://user-images.githubusercontent.com/83577917/119869001-626aaa80-bf3d-11eb-9239-76ec5cbafe2f.jpg))
+
     
                Fig 3.0 
  
