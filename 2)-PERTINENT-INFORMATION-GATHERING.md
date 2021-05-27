@@ -204,6 +204,10 @@ Table 1 Information Collected by various sources
 This is a bowling machine is a device which enables a batsman to practice (usually in the nets) and to hone specific skills through repetition of the ball being bowled at a certain length, line and speed. It can also be used when there is no-one available to bowl, or no one of the desired style or standard.
 There are a number of different types of bowling machine available to cricket coaches, each quite different in the ways they achieve the required delivery, though most allow the use of remote control, so that a coach can be closer to a batsman when the stroke is played.
 
+SOURCE:
+https://www.researchgate.net/publication/343655414_Design_and_Fabrication_of_Cricket_Ball_Launching_Machine
+
+
 2) 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgh8t1mBgg-j7yZR3Hu8mjg-CnHcyQ16rNw&usqp=CAU)
 
@@ -219,6 +223,8 @@ Easy to install
 
 Highly portable
 
+SOURCE:
+http://www.bola.co.uk/
 3)
 ![](https://5.imimg.com/data5/QZ/NJ/IN/SELLER-5257771/tennis-ball-throwing-machine-250x250.jpeg)
 
