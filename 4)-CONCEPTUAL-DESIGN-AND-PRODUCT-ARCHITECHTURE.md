@@ -14,11 +14,11 @@
 
 ## 2.2 FUNCTION TREE
 
-![Screenshot (397)](https://user-images.githubusercontent.com/76808145/119466832-9fc71080-bd62-11eb-8c81-3303f0002444.png)
+![Screenshot (489)](https://user-images.githubusercontent.com/83577917/119966220-ba022800-bfc8-11eb-9144-df6fcccf33a1.png)
 
 ## 2.3 FUNCTIONAL CLUSTERING 
 
-![Screenshot (399)](https://user-images.githubusercontent.com/83577917/119470515-0ac61680-bd66-11eb-831a-31c197bb4e3a.png)
+![Screenshot (491)](https://user-images.githubusercontent.com/83577917/119966876-617f5a80-bfc9-11eb-912c-c9842fa1ed54.png)
 
 ## 2.4 SUB SYSTEMS IDENTIFIED
 
