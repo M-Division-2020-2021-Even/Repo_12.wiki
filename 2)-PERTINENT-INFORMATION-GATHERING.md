@@ -168,6 +168,11 @@ The Arduino simulator is a virtual portrayal of the circuits of Arduino in the r
 3)
 ![](https://i.stack.imgur.com/6aljX.png)
 
+The electric motors are spinning at ~7000 RPM (no load), 
+the motor specs are here: http://www.banebots.com/product/M5-RS555-12.html
+A wheel (with mass of 0.05 kg and radius of 50 mm) is connected to each motor
+The tennis ball is dropped down the pipe and ends up in between the two rotating disks
+The launching angle is 20 degrees
 
 
 
