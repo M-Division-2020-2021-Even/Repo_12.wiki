@@ -11,7 +11,7 @@
 |07|Provide time gap for next ball||
 |08|Detect the speed of ball||
 |09|Varying speed of ball||
-|10|Provide notice when  machine is OFF or ON||
+|10|Indicate when  machine is ON/OFF||
 
 ## 2.2 FUNCTION TREE
 
