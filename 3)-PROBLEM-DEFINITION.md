@@ -11,7 +11,7 @@
 |5.|Should the device be height adjustable?|Yes, the device should be height adjustable|Function|
 |6.|What type of ball should be launched?|Device should be able to launch light weight balls like low tennis, plastic balls etc|Objective|
 |7.|How many balls should be launched once the device is loaded?|Around 8-10 balls once loaded|Constraint|
-|8.|What is speed at which the ball should be launched?|The ball should be launched at about 60-80 Kmph|Constraint|
+|8.|What is speed at which the ball should be launched?|The ball should be launched at about 40-60 Kmph|Constraint|
 |9.|How much should the machine weight?|The machine should not weigh more than 3 kg and it should be easy to carry|Constraint|
 |10.|How many balls should be thrown per min?|It should be able to throw 8-10 balls per minute|Constraint|
 |11.|What should be the size of the machine?|The size should not be more than 2ft in length, 2ft in breadth and 6ft in height|Constraint|
@@ -49,7 +49,7 @@
 |-----|-----------|
 |1.|Once the device is loaded it should be able to launch 8-10 balls| 
 |2.|The ball should be launched at the height of 5 ft|
-|3.|The ball should be launched at about 60-80 kmph|
+|3.|The ball should be launched at about 40-60 kmph|
 |4.|The machine should not weigh more than 3 kg and it should be easy to carry|
 |5.|It should be able to throw 8-10 balls per minute|
 |6.|The size should not be more than 2ft in length, 2ft in breadth and 6ft in height|
@@ -59,7 +59,7 @@
 
 ### Problem definition version 1.2
        
-****Design a semiautomatic bowling machine which is portable, user/eco friendly, able to launch light weight balls with a speed bowling delivery style and can be operated in both indoor and outdoor conditions. The dimensions of the machine must not exceed 2ft * 2ft * 6ft, should not weigh more than 3 kg and it should be easy to carry, once the device is loaded it should be able to launch 8-10 balls, ball should be launched at the height of 5 ft, able to launch at the speed of 60-80 kmph, the diameter of the ball should be 7.5 cm and weight of ball should be 56.0-59.4 g, the cost must not exceed Rs 6000.**
+****Design a semiautomatic bowling machine which is portable, user/eco friendly, able to launch light weight balls with a speed bowling delivery style and can be operated in both indoor and outdoor conditions. The dimensions of the machine must not exceed 2ft * 2ft * 6ft, should not weigh more than 3 kg and it should be easy to carry, once the device is loaded it should be able to launch 8-10 balls, ball should be launched at the height of 5 ft, able to launch at the speed of 40-60 kmph, the diameter of the ball should be 7.5 cm and weight of ball should be 56.0-59.4 g, the cost must not exceed Rs 6000.**
 
 
 
@@ -68,17 +68,17 @@
 |SI.No|Functions|
 |-----|---------|
 |1.|The device should be height adjustable|
-|2.|After launching a ball, the machine holds the next ball for a while, so there is a time gap|
-|3.|The ball can be launched to a short/long distance|
-|4.|The device should give the indication when the balls are empty|
-|5.|The machine should be able to find the speed of the ball|
-|6.|Machine should give an indication when it is ON/OFF|
-|7.|Device must be able to vary the speed of the ball|
-|8.|The machine should sense the ball|
+|2.|The machine should sense the ball|
+|3.|After launching a ball, the machine holds the next ball for a while, so there is a time gap|
+|4.|Device must be able to vary the speed of the ball|
+|5.|The ball can be launched to a short/long distance|
+|6.|The machine should be able to find the speed of the ball|
+|7.|The device should give the indication when the balls are empty|
+|8.|Machine should give an indication when it is ON|
 
 
 ### Problem definition version 1.3
       
-******Design a semiautomatic bowling machine which is portable, user/eco friendly, able to launch light weight balls with a speed bowling delivery style and can be operated in both indoor and outdoor conditions. The dimensions of the machine must not exceed 2ft * 2ft * 6ft, should not weigh more than 3 kg and it should be easy to carry, once the device is loaded it should be able to launch 8-10 balls, ball should be launched at the height of 5 ft, able to launch at the speed of 60-80 kmph, the diameter of the ball should be 7.5 cm and weight of ball should be 56.0-59.4 g, the cost must not exceed Rs 6000. The machine must be user/eco-friendly, launching range should be long/short and there is a short time gap between the successive launchings, the device should give the indication when the balls are empty.******
+******Design a semiautomatic bowling machine which is portable, user/eco friendly, able to launch light weight balls with a speed bowling delivery style and can be operated in both indoor and outdoor conditions. The dimensions of the machine must not exceed 2ft * 2ft * 6ft, should not weigh more than 3 kg and it should be easy to carry, once the device is loaded it should be able to launch 8-10 balls, ball should be launched at the height of 5 ft, able to launch at the speed of 40-60 kmph, the diameter of the ball should be 7.5 cm and weight of ball should be 56.0-59.4 g, the cost must not exceed Rs6000. The device should have the height adjustability feature, able to sense the ball, launching range should be long or short and there is a short time gap between the successive launchings, device must vary the speed of the ball and able to find it's speed, device should give the indication when balls are empty and when the device is ON.******
 
 
