@@ -2,16 +2,15 @@
 
 |SL NO|FUNCTIONS|USER/DESIGNER PERSPECTIVE|
 |-----|---------|-------------------------|
-|01|Store the ball||
-|02|Sence the ball||
-|03|Notify when ball stored||
-|04|Set the desired angle||
-|05|Launch the ball||
-|06|Notify when ball launched||
-|07|Provide time gap for next ball||
-|08|Detect the speed of ball||
-|09|Varying speed of ball||
-|10|Indicate when  machine is ON/OFF||
+|1.|Store the ball||
+|2.|Sence the ball||
+|3.|Height adjustable||
+|4.|Indication when balls are empty||
+|5.|Launch the ball||
+|6.|Provide time gap for next ball||
+|7.|Detect the speed of ball||
+|8.|Varying speed of ball||
+|9.|Indication when machine is ON/OFF||
 
 ## 2.2 FUNCTION TREE
 
