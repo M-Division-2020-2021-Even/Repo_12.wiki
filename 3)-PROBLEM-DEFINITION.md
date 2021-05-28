@@ -25,6 +25,7 @@
 |19.|Should the machine able to find the speed of the ball?|Yes, the machine must be able to find the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
 |21.|Should the device able to vary the speed of the ball|Yes, the device must be able to vary the speed of the ball|Function|
+|22.|Should the device launch the ball at the different angle of the projectile?|Yes, device must be able to launch the balls at different angles of projectile|Function|
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
 
@@ -72,6 +73,7 @@
 |5.|The machine should be able to find the speed of the ball|
 |6.|Machine should give an indication when it is ON/OFF|
 |7.|Device must be able to vary the speed of the ball|
+|8.|Device must be able to launch the balls at different angles of projectile|
 
 ### Problem definition version 1.3
       
