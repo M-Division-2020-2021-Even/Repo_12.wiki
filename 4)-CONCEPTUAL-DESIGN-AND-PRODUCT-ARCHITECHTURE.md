@@ -42,12 +42,11 @@
 
 ### 2.6.3 CONCEPT-3
 
- ![WhatsApp Image 2021-05-25 at 3 56 01 PM](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
+![](![WhatsApp Image 2021-05-25 at 5 12 27 PM](https://user-images.githubusercontent.com/83577917/119493148-854e6080-bd7d-11eb-8232-f6cd93133adf.jpeg))
 
 ### 2.6.4 CONCEPT-4
 
-![WhatsApp Image 2021-05-25 at 5 12 27 PM](https://user-images.githubusercontent.com/83577917/119493148-854e6080-bd7d-11eb-8232-f6cd93133adf.jpeg)
-
+![]( ![WhatsApp Image 2021-05-25 at 3 56 01 PM](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg))
 
 
 
