@@ -3,14 +3,14 @@
 |SL NO|FUNCTIONS|USER/DESIGNER PERSPECTIVE|
 |-----|---------|-------------------------|
 |1.|Store the ball||
-|2.|Sence the ball||
+|2.|Sense the ball||
 |3.|Height adjustable||
 |4.|Indication when balls are empty||
 |5.|Launch the ball||
 |6.|Provide time gap for next ball||
 |7.|Detect the speed of ball||
 |8.|Varying speed of ball||
-|9.|Indication when machine is ON/OFF||
+|9.|Indication when machine is ON||
 
 ## 2.2 FUNCTION TREE
 
