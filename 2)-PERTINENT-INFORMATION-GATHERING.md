@@ -32,8 +32,7 @@ i) TENNIS BALL LAUNCHER
 The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier. 
  
 ![](https://tennispredict.com/wp-content/uploads/2019/09/8428257911_2f21cb9d5b_b.jpg)
-
-               Fig 1.0 
+ 
 
 ii) LINE THROWING APPARATUS IN SHIPS
 
@@ -42,7 +41,6 @@ It uses a variety of launching methods and can be used for numerous maritime app
      
 ![](https://www.marineinsight.com/wp-content/uploads/2020/08/LTA.png.webp)
 
-               Fig 2.0 
 
 iii)  PROJECTILE  LAUNCHER 
  
@@ -51,7 +49,6 @@ iii)  PROJECTILE  LAUNCHER
 ![](https://i.pinimg.com/originals/e0/95/61/e095614bb859f6843f0390b7cce677cc.jpg)
 
     
-               Fig 3.0 
  
   
 ## 3) Have you gone through any DIY projects?
@@ -60,7 +57,7 @@ iii)  PROJECTILE  LAUNCHER
 1)    DOITYOURSELF.COM 
 2)    DIY Ideas 
 3)    DIY.engineering 
-4)    Makershare
+4)    Makershare.com
 5)    Forum.adafruit.com
 6)    Forum.ardino.cc
 7)    Instructables.com  
@@ -109,7 +106,7 @@ Table 1 Information Collected by various sources
 |8|Final Assembly|A final assembly is the last stage in the manufacturing process, the point where the components of a product are put together|https://www.wise-geek.com/what-is-a-final-assembly.htm|
 
 ## 6) What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-1) 
+### Solution : 1
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HIU8QCayms04Ol0MxfKm63k3WTUBsHTy8w&usqp=CAU)
 
 This is a bowling machine is a device which enables a batsman to practice (usually in the nets) and to hone specific skills through repetition of the ball being bowled at a certain length, line and speed. It can also be used when there is no-one available to bowl, or no one of the desired style or standard.
@@ -119,7 +116,7 @@ SOURCE:
 https://www.researchgate.net/publication/343655414_Design_and_Fabrication_of_Cricket_Ball_Launching_Machine
 
 
-2) 
+### Solution : 2 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgh8t1mBgg-j7yZR3Hu8mjg-CnHcyQ16rNw&usqp=CAU)
 
 Easy to operate
@@ -138,7 +135,7 @@ http://www.bola.co.uk/
 
 
 
-3)
+### Solution : 3
 ![](https://5.imimg.com/data5/QZ/NJ/IN/SELLER-5257771/tennis-ball-throwing-machine-250x250.jpeg)
 
 Most of the space in the machine is a hopper that contains the balls. At the bottom of the hopper, near the front, is a rotor with space for six balls. The balls slot into the spaces on the rotor by gravity, which then takes them into the innards of the mechanism. The rotor passes over a trap-door, which the ball opens with its weight, falling into a small chamber.
@@ -150,43 +147,40 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 
 
 
-## 7)  
-HINTS AND IDEAS FOR LAUNCHING DEVICES
+## 7)  Hints and ideas for launching devices
 
-1)TRAJECTORY BALL LAUNCHER 
+### 1) TRAJECTORY BALL LAUNCHER 
 
 ![30 0](https://user-images.githubusercontent.com/83577917/119920942-ccf60780-bf8a-11eb-8f27-c24d624b8c66.jpg)
 
 
 Since the launcher will launch the ball so that it launches with a parabolic trajectory, the physics behind projectile motion comes into play. ... It is torsion powered with many ropes twisted in a figure-8 formation around one end of the beam, with the projectile in a bucket at the other end to be launched.
 
-2) AURDINO-SIM 
+### 2) AURDINO-SIM 
 
 ![](https://www.elprocus.com/wp-content/uploads/arduino-sim.jpg)
  
 The Arduino simulator is a virtual portrayal of the circuits of Arduino in the real world. The Simulator helps beginner and professional designers to learn, program, and create their projects without wasting time on collecting hardware equipments.
 
-3)
-Torque REQUIRED ROLLER BALL LAUNCHER
+### 3) Torque REQUIRED ROLLER BALL LAUNCHER
 
 ![](https://i.stack.imgur.com/6aljX.png)
 
 The electric motors are spinning at ~7000 RPM (no load), 
 
-the motor specs are here: http://www.banebots.com/product/M5-RS555-12.html
+The motor specs are here: http://www.banebots.com/product/M5-RS555-12.html
 
 A wheel (with mass of 0.05 kg and radius of 50 mm) is connected to each motor
 The tennis ball is dropped down the pipe and ends up in between the two rotating disks
 The launching angle is 20 degrees
 
 
-4) 
-ROTARY J0INT
+### 4) ROTARY J0INT
 
 
 ![](https://lh3.googleusercontent.com/proxy/edo1kY6Dw6O8GD7fET7g-_TG9heWEP0qtCyjjum73jdLiUXiX8DR6a2xBhaWmENtXfdEn5d3MW4UimvoGgvSd8nvGINGiIgqHaoekHgHZkGxWPl49Pts4X3RR1n1nSgY047l3BFO62J1qgFGtEOY7-vFNwnF2CrQsfX8ZURa0U5WFHk6aaLGmSqlxA)
 
- rotary joint - a freely moving joint in which movement is limited to rotation; "the articulation of the radius and ulna in the arm is a pivot joint" articulatio trochoidea, pivot joint, rotatory joint. articulatio synovialis, diarthrosis, synovial joint - a joint so articulated as to move freely.
+ Rotary joint - a freely moving joint in which movement is limited to rotation; "the articulation of the radius and ulna in the arm is a pivot joint" articulatio trochoidea, pivot joint, rotatory joint. articulatio synovialis, diarthrosis, synovial joint - a joint so articulated as to move freely.
 
 
 ### 8) Calculate cost estimation for the existing solution.
