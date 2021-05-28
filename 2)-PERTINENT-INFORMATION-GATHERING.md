@@ -150,7 +150,8 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 
 
 
-## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+## 7)  
+HINTS AND IDEAS FOR LAUNCHING DEVICES
 
 1)TRAJECTORY BALL LAUNCHER 
 
