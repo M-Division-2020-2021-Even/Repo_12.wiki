@@ -24,6 +24,7 @@
 |18.|What should be the overall cost of the device should be?|The budget should not exceed Rs 6000|Constraint|
 |19.|Should the machine able to find the speed of the ball?|Yes, the machine must be able to find the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
+|21.|Should the device able to vary the speed of the ball|Yes, the device must be able to vary the speed of the ball|Function|
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
 
@@ -70,6 +71,7 @@
 |4.|The device should give the indication when the balls are empty|
 |5.|The machine should be able to find the speed of the ball|
 |6.|Machine should give an indication when it is ON/OFF|
+|7.|Device must be able to vary the speed of the ball|
 
 ### Problem definition version 1.3
       
