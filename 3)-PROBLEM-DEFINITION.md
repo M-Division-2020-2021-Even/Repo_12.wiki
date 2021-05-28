@@ -25,7 +25,7 @@
 |19.|Should the machine able to detect the speed of the ball?|Yes, the machine must be able to detect the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
 |21.|Should the device able to vary the speed of the ball?|Yes, the device must be able to vary the speed of the ball|Function|
-|22.|Will the machine be able to sense the ball or not|Yes, the machine should sense the ball|Function|
+|22.|Will the machine be able to sense the ball or not?|Yes, the machine should sense the ball|Function|
 
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
