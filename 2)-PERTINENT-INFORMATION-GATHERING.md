@@ -39,7 +39,7 @@ ii) LINE THROWING APPARATUS IN SHIPS
 It uses a variety of launching methods and can be used for numerous maritime applications. From hauling supplies, connecting ships, and providing supply lines, to aiding in rescue operations, line throwing apparatus are an essential component of any ship, irrespective of whether it traverses the oceans or stays within domestic waters. 
   
    
-![](![ship](https://user-images.githubusercontent.com/83577917/119953953-23c80500-bfbc-11eb-9603-d075d5c97c5e.png))
+![ships 333](https://user-images.githubusercontent.com/83577917/119955016-3db61780-bfbd-11eb-99c2-3d817775e5ec.png)
 
 
 iii)  PROJECTILE  LAUNCHER 
