@@ -22,7 +22,8 @@
 |16.|What should be the launching range?|The launching range should be long/short|Function|
 |17.|Should machine give indication when balls are empty?|Yes, the device should give the indication when the balls are empty|Function|
 |18.|What should be the overall cost of the device should be?|The budget should not exceed Rs 6000|Constraint|
-|19.|Should the machine able to find the speed of the ball|Yes, the machine should be able to find the speed of the ball|Function|
+|19.|Should the machine able to find the speed of the ball?|Yes, the machine should be able to find the speed of the ball|Function|
+|20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
 
@@ -68,6 +69,7 @@
 |3.|The launching range should be long/short|
 |4.|The device should give the indication when the balls are empty|
 |5.|The machine should be able to find the speed of the ball|
+|6.|Machine should give an indication when it is ON/OFF|
 
 ### Problem definition version 1.3
       
