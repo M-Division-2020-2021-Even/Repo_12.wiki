@@ -153,6 +153,7 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
 **1)**
+
 ![30 0](https://user-images.githubusercontent.com/83577917/119920942-ccf60780-bf8a-11eb-8f27-c24d624b8c66.jpg)
 
 
