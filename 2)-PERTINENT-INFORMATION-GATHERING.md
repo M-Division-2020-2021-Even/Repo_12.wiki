@@ -166,6 +166,12 @@ Since the launcher will launch the ball so that it launches with a parabolic tra
 The Arduino simulator is a virtual portrayal of the circuits of Arduino in the real world. The Simulator helps beginner and professional designers to learn, program, and create their projects without wasting time on collecting hardware equipments.
 
 3)
+![](https://i.stack.imgur.com/6aljX.png)
+
+
+
+
+
 ![](https://lh3.googleusercontent.com/proxy/edo1kY6Dw6O8GD7fET7g-_TG9heWEP0qtCyjjum73jdLiUXiX8DR6a2xBhaWmENtXfdEn5d3MW4UimvoGgvSd8nvGINGiIgqHaoekHgHZkGxWPl49Pts4X3RR1n1nSgY047l3BFO62J1qgFGtEOY7-vFNwnF2CrQsfX8ZURa0U5WFHk6aaLGmSqlxA)
 
  rotary joint - a freely moving joint in which movement is limited to rotation; "the articulation of the radius and ulna in the arm is a pivot joint" articulatio trochoidea, pivot joint, rotatory joint. articulatio synovialis, diarthrosis, synovial joint - a joint so articulated as to move freely.
