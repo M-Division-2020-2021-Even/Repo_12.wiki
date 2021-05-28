@@ -27,10 +27,10 @@
 
 |SI.No|Objectives|
 |-----|----------|
-|1.|The machine should be semi-automatic|
-|2.|The machine should be portable|
-|3.|Delivery style should be speed bowling|
-|4.|The device should be height adjustable|
+|1.|Device should be user/eco friendly|
+|2.|The machine should be semi-automatic|
+|3.|The machine should be portable|
+|4.|Delivery style should be speed bowling|
 |5.|Device should be able to launch light weight balls like low tennis, plastic balls etc|
 |6.|The device should be operated in both outdoor and indoor conditions|
 
@@ -62,10 +62,10 @@
 
 |SI.No|Functions|
 |-----|---------|
-|1.|Machine is eco-friendly|
-|1.|After launching a ball, the machine holds the next ball for a while, so there is a time gap|
-|2.|The launching range should be long/short|
-|3.|The device should give the indication when the balls are empty|
+|1.|The device should be height adjustable|
+|2.|After launching a ball, the machine holds the next ball for a while, so there is a time gap|
+|3.|The launching range should be long/short|
+|4.|The device should give the indication when the balls are empty|
 
 ### Problem definition version 1.3
       
