@@ -22,10 +22,11 @@
 |16.|What should be the launching range?|The launching range should be long/short|Function|
 |17.|Should machine give indication when balls are empty?|Yes, the device should give the indication when the balls are empty|Function|
 |18.|What should be the overall cost of the device should be?|The budget should not exceed Rs 6000|Constraint|
-|19.|Should the machine able to find the speed of the ball?|Yes, the machine must be able to find the speed of the ball|Function|
+|19.|Should the machine able to detect the speed of the ball?|Yes, the machine must be able to detect the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
 |21.|Should the device able to vary the speed of the ball?|Yes, the device must be able to vary the speed of the ball|Function|
-|22.|Should the device launch the ball at the different angle of the projectile?|Yes, device must be able to launch the balls at different angles of projectile|Function|
+|22.|Will the machine be able to sense the ball or not|Yes, the machine should sense the ball|Function|
+
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
 
@@ -68,12 +69,13 @@
 |-----|---------|
 |1.|The device should be height adjustable|
 |2.|After launching a ball, the machine holds the next ball for a while, so there is a time gap|
-|3.|The launching range should be long/short|
+|3.|The ball can be launched to a short/long distance|
 |4.|The device should give the indication when the balls are empty|
 |5.|The machine should be able to find the speed of the ball|
 |6.|Machine should give an indication when it is ON/OFF|
 |7.|Device must be able to vary the speed of the ball|
-|8.|Device must be able to launch the balls at different angles of projectile|
+|8.|The machine should sense the ball|
+
 
 ### Problem definition version 1.3
       
