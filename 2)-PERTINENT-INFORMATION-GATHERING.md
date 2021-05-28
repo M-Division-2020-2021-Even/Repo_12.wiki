@@ -38,8 +38,7 @@ ii) LINE THROWING APPARATUS IN SHIPS
  Line throwing apparatus refers to a class of life-saving appliances (LSA) that are found on every vessel. It is used to throw weighted ropes known as lines over long distances. 
 It uses a variety of launching methods and can be used for numerous maritime applications. From hauling supplies, connecting ships, and providing supply lines, to aiding in rescue operations, line throwing apparatus are an essential component of any ship, irrespective of whether it traverses the oceans or stays within domestic waters. 
      
-![](https://www.marineinsight.com/wp-content/uploads/2020/08/LTA.png.webp)
-
+![](![ship](https://user-images.githubusercontent.com/83577917/119953713-ea8f9500-bfbb-11eb-876c-c8fcdd9b2469.jpg))
 
 iii)  PROJECTILE  LAUNCHER 
  
