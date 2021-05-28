@@ -166,15 +166,20 @@ Since the launcher will launch the ball so that it launches with a parabolic tra
 The Arduino simulator is a virtual portrayal of the circuits of Arduino in the real world. The Simulator helps beginner and professional designers to learn, program, and create their projects without wasting time on collecting hardware equipments.
 
 3)
+Torque required roller ball launcher
+
 ![](https://i.stack.imgur.com/6aljX.png)
 
 The electric motors are spinning at ~7000 RPM (no load), 
+
 the motor specs are here: http://www.banebots.com/product/M5-RS555-12.html
+
 A wheel (with mass of 0.05 kg and radius of 50 mm) is connected to each motor
 The tennis ball is dropped down the pipe and ends up in between the two rotating disks
 The launching angle is 20 degrees
 
 
+4) 
 
 
 ![](https://lh3.googleusercontent.com/proxy/edo1kY6Dw6O8GD7fET7g-_TG9heWEP0qtCyjjum73jdLiUXiX8DR6a2xBhaWmENtXfdEn5d3MW4UimvoGgvSd8nvGINGiIgqHaoekHgHZkGxWPl49Pts4X3RR1n1nSgY047l3BFO62J1qgFGtEOY7-vFNwnF2CrQsfX8ZURa0U5WFHk6aaLGmSqlxA)
