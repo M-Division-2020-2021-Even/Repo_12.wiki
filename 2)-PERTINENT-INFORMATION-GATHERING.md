@@ -148,45 +148,15 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
-### * TENNIS BALL LAUNCHER
+1)
 
-Under pressure
 
-The air pressure pushing on the ball overpowers resistance from the detent. This causes the ball to shoot down the barrel and onto the court. When the pressure has been released the entrance flap is released and another ball is able to enter the tube. The process is repeated until all balls are depleted.    
 
-Creating the perfect shot
-
-If you’ve ever used a ball machine you may have noticed that the angle, height, depth and spin of the shot can be adjusted to suit individual player preferences and the type of shot they wish to practice. This is done by altering the rotation speed of the wheels. For example, if the upper wheel is spinning faster than the lower wheel the machine will be able to create topspin. When the lower wheel spins faster than its upper counterpart backspin is created. You may have seen a similar effect created in T-shirt, confetti and fake snow launch machines.
-
-### * Line throwing apparatus on ships
-
-Types and Working Mechanism
-
-Modern-day line throwing apparatus are powered using rockets, pneumatic systems, or slingshot mechanisms. They fall under two main categories of propulsion- pyrotechnic, and pneumatic.
-Pyrotechnic systems make use of an ignition that is used to launch the line, whereas pneumatic systems make use of built-up pressure.
-Pyrotechnic systems are volatile and can be extremely dangerous due to accidental ignition. In response to growing concerns about the safety of pyrotechnic systems, pneumatic based launchers were invented and widely implemented in the late 20th century.
  
-![](https://www.marineinsight.com/wp-content/uploads/2020/07/MI-32_Line-Throwing-Apparatus_Pic-1-1.jpg)
 
-**Rocket based launchers** are a type of pyrotechnic system and are commonly preferred as they meet SOLAS requirements and are easily available commercially. They involve the ignition of the main rocket that is attached to a line made of a strong material that is capable of flexing without tearing. Another modern-day apparatus is the shoulder-fired line thrower, that is similar to a rocket-propelled system launched from the shoulder. This results in added stability and is usually lightweight enough to be easily carried. It has a very high-range owing to the propulsion power of the firing systems. The slingshot mechanism also has a high range and is considered to be very accurate. Most of these systems can be operated by a single person and are portable.
 
-**Pneumatic line throwers** are a very common type of launcher mechanism that has been in use from the late 20th century. Despite the prevalence of other technologies, it is still used at present for ship to ship and ship to shore application. The system makes use of Newton’s Third Law- every action has an equal and opposite reaction. Due to pent up pressure within the launcher module, the line and weighted projectile are propelled forwards. Since air provides the propelling force, there is no issue with recoil or reverse blasts. The range and direction are determined by the amount of pressure build-up.
 
-### * PROJECTILE LAUNCHER
 
-What is Included with the Projectile Launcher? 
-
-1) Launcher 
-2) Level 
-3) 6 Steel balls
-4) Roll of wax marking paper
-5) Hand pump 
-6) Photogate cable
-7) Pair of safety goggles
-
-Working
-
-A unique pneumatic launching system provides excellent repeatability at angles between 0 and 70 degrees and up to a distance of 2.5 m. Upon setting the desired angle and range, the hand pump is then used to pressurize the system. To initiate the launch, the launching system requires simultaneous engagement of the “Arm” and “Launch” buttons. This allows the ball to be launched quickly and easily.
 
 ### 8) Calculate cost estimation for the existing solution.
 
