@@ -87,7 +87,10 @@ iii)  PROJECTILE  LAUNCHER
 |7|Rubber foot pads|![8 00](https://user-images.githubusercontent.com/83577917/119851911-75c14a00-bf2c-11eb-8392-1a953edab83d.jpg)|
 |8|Final Assembly|![download 1](https://user-images.githubusercontent.com/83577917/119854981-2c262e80-bf2f-11eb-968b-c1f95bff6996.jpg)|
 
-YOUTUBE:  https://www.youtube.com/watch?v=43UVNi1CgFs&t=6s
+**Sources:**
+
+Youtube : https://www.youtube.com/watch?v=43UVNi1CgFs&t=6s
+Youtube : https://www.youtube.com/watch?v=2pZU_Rwc32E
 
 ## 5)  Make sure that the information you collect are recent enough.
 
