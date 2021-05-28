@@ -152,8 +152,9 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
-1)
-![](https://letstalkscience.ca/sites/default/files/2019-12/Catapult_Italy.jpg)
+**1)**
+![30 0](https://user-images.githubusercontent.com/83577917/119920942-ccf60780-bf8a-11eb-8f27-c24d624b8c66.jpg)
+
 
 Since the launcher will launch the ball so that it launches with a parabolic trajectory, the physics behind projectile motion comes into play. ... It is torsion powered with many ropes twisted in a figure-8 formation around one end of the beam, with the projectile in a bucket at the other end to be launched.
 
