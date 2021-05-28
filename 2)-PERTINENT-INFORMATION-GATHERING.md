@@ -119,17 +119,9 @@ https://www.researchgate.net/publication/343655414_Design_and_Fabrication_of_Cri
 ### Solution : 2 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgh8t1mBgg-j7yZR3Hu8mjg-CnHcyQ16rNw&usqp=CAU)
 
-Easy to operate
+The main mechanism of the machine consists of two heavy wheels, between 30 and 50 cm in diameter, fitted with solid or pneumatic rubber tyres, each driven by its own electric motor. ... A chute delivers the ball between the wheels, protecting the coach's hands.
 
-Sensor driven wheels
 
-Electronic Line/Length change mechanism
-
-Advanced digital operations
-
-Easy to install
-
-Highly portable
 SOURCE:
 http://www.bola.co.uk/
 
