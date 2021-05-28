@@ -24,7 +24,7 @@
 |18.|What should be the overall cost of the device should be?|The budget should not exceed Rs 6000|Constraint|
 |19.|Should the machine able to find the speed of the ball?|Yes, the machine must be able to find the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
-|21.|Should the device able to vary the speed of the ball|Yes, the device must be able to vary the speed of the ball|Function|
+|21.|Should the device able to vary the speed of the ball?|Yes, the device must be able to vary the speed of the ball|Function|
 |22.|Should the device launch the ball at the different angle of the projectile?|Yes, device must be able to launch the balls at different angles of projectile|Function|
 
 ## 1.1)	IDENTIFYING CLIENT'S OBJECTIVES  
