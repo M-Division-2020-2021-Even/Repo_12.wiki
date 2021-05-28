@@ -8,7 +8,7 @@
 |2.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |3.|What is the height from which the ball should be launched?|The ball should be launched at the height of 5ft|Constraint|
 |4.|What should be the bowling delivery style?|Delivery style should be speed bowling|Objective|
-|5.|Should the device be height adjustable?|Yes, the device should be height adjustable|Objective|
+|5.|Should the device be height adjustable?|Yes, the device should be height adjustable|Function|
 |6.|What type of ball should be launched?|Device should be able to launch light weight balls like low tennis, plastic balls etc|Objective|
 |7.|How many balls should be launched once the device is loaded?|Around 8-10 balls once loaded|Constraint|
 |8.|What is speed at which the ball should be launched?|The ball should be launched at about 60-80 Kmph|Constraint|
