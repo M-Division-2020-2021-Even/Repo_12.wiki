@@ -41,7 +41,7 @@
 
 ### Problem definition version 1.1
       
-****Design a semiautomatic bowling machine which is portable, able to launch light weight balls with a speed bowling delivery style and has a height adjustability feature, can be operated in both indoor and outdoor conditions.****
+****Design a semiautomatic bowling machine which is portable, user/eco friendly, able to launch light weight balls with a speed bowling delivery style and has a height adjustability feature, can be operated in both indoor and outdoor conditions.****
 
 ## 1.2)	IDENTIFYING THE CONSTRAINTS 
 
