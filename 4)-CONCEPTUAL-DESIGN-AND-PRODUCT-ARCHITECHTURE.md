@@ -27,8 +27,8 @@
 3) Notification unit 
 
 ## 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
-										
-![Screenshot (373)](https://user-images.githubusercontent.com/83577917/119384411-4c14e280-bce2-11eb-930d-1ad6f55c33e5.png)
+
+![Screenshot (514)](https://user-images.githubusercontent.com/83577917/119970709-b1602080-bfcd-11eb-884b-c250b5deae8a.png)										
 
 ## 2.6 CONCEPT GENERATION
 
