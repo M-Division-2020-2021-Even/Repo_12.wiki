@@ -152,14 +152,18 @@ https://timesofindia.indiatimes.com/most-searched-products/sports-equipment/top-
 
 ## 7)   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
-**1)**
+1)TRAJECTORY BALL LAUNCHER 
 
 ![30 0](https://user-images.githubusercontent.com/83577917/119920942-ccf60780-bf8a-11eb-8f27-c24d624b8c66.jpg)
 
 
 Since the launcher will launch the ball so that it launches with a parabolic trajectory, the physics behind projectile motion comes into play. ... It is torsion powered with many ropes twisted in a figure-8 formation around one end of the beam, with the projectile in a bucket at the other end to be launched.
 
+2) AURDINO-SIM 
+
+![](https://www.elprocus.com/wp-content/uploads/arduino-sim.jpg)
  
+The Arduino simulator is a virtual portrayal of the circuits of Arduino in the real world. The Simulator helps beginner and professional designers to learn, program, and create their projects without wasting time on collecting hardware equipments.
 
 
 
