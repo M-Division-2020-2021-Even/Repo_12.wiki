@@ -21,7 +21,7 @@
 |15.|Should the device be operated indoor or outdoor or both?|The device should be operated in both outdoor and indoor conditions|Objective|
 |16.|What should be the launching range?|The launching range should be long/short|Function|
 |17.|Should machine give indication when balls are empty?|Yes, the device should give the indication when the balls are empty|Function|
-|18.|What should be the overall cost of the device should be?|The budget should not exceed Rs 6000|Constraint|
+|18.|What should be the overall cost of the device should be?|The budget should not exceed Rs6000|Constraint|
 |19.|Should the machine able to detect the speed of the ball?|Yes, the machine must be able to detect the speed of the ball|Function|
 |20.|Should machine give an indication when it is ON/OFF?|Machine should give an indication when it is ON/OFF|Function|
 |21.|Should the device able to vary the speed of the ball?|Yes, the device must be able to vary the speed of the ball|Function|
