@@ -156,7 +156,7 @@ The Arduino simulator is a virtual portrayal of the circuits of Arduino in the r
 
 ### 3) Torque REQUIRED ROLLER BALL LAUNCHER
 
-![](https://i.stack.imgur.com/6aljX.png)
+![](![pipe](https://user-images.githubusercontent.com/83577917/119955280-8a99ee00-bfbd-11eb-89d5-2aeac7316a71.png))
 
 The electric motors are spinning at ~7000 RPM (no load), 
 
