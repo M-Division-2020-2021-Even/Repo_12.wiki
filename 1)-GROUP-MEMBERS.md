@@ -1,4 +1,4 @@
-|Sl.No|Student name|Student USN|Roll No|
+|Sl.NO|Student name|Student USN|Roll No|
 |-----|------------|-----------|-------|
 |1|KISHORKUMAR T|01FE20BCS234|1322|
 |2|ATHARV KADOLE|01FE20BCS041|1329|
