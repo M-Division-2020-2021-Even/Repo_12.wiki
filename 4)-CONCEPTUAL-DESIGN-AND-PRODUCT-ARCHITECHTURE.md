@@ -22,9 +22,10 @@
 
 ## 2.4 SUB SYSTEMS IDENTIFIED
 
-1) Storing unit
-2) Launching unit
-3) Notification unit 
+|--|-------------|
+|1.| Storing unit|
+|2.| Launching unit|
+|3.| Notification unit| 
 
 ## 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
 
