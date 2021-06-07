@@ -8,10 +8,10 @@
 |Cost|7|-|+|+|DETUM|
 |Ease of use|5|-|-|0|DETUM|
 |Maintenance|6|0|+|+|DETUM|
-|Space consumed|5|+|0|-|DETUM|
-|Positive[+]score||25||||
-|Negative[-]score||-20||||
-|Total score||5||||
+|Space consumed|6|-|0|-|DETUM|
+|Positive[+]score||21||||
+|Negative[-]score||-26||||
+|Total score||-5||||
 
 ## 5.2 JUSTIFICATIONS :
 
