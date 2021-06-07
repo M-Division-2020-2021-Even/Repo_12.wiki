@@ -2,13 +2,13 @@
 
 |OBJECTIVE|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|---------|-------------|-------------|-------------|-------------|
-|Portability|8||||DETUM|
-|Safety|9||||DETUM|
-|Aesthetics|6||||DETUM|
-|Cost|7||||DETUM|
-|Ease of use|5||||DETUM|
-|Maintenance|6||||DETUM|
-|Space consumed|5||||DETUM|
+|Portability|8|-|+|0|DETUM|
+|Safety|9|+|0|+|DETUM|
+|Aesthetics|6|++|-|0|DETUM|
+|Cost|7|-|+|+|DETUM|
+|Ease of use|5|-|-|0|DETUM|
+|Maintenance|6|0|+|+|DETUM|
+|Space consumed|5|+|0|-|DETUM|
 |Positive[+]score||||||
 |Negative[-]score||||||
 |Total score||||||
