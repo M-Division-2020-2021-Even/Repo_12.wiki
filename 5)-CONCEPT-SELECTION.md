@@ -18,7 +18,7 @@
 ### Design Idea 1 :
 
 |Objectives|Score allocated|Justification of score|
-|----------|-------------|----------------------|
+|----------|---------------|----------------------|
 |Portability|-8|This machine cant be portable as that of datum|
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
 |Aesthetics|12|For external look this device seems for good enough compare with datum|
@@ -30,7 +30,7 @@
 ### Design Idea 2 :
 
 |Objectives|Score allocated|Justification of score|
-|----------|-------------|----------------------|
+|----------|---------------|----------------------|
 |Portability|0||
 |Safety|-9||
 |Aesthetics|-6||
@@ -42,7 +42,7 @@
 ### Design Idea 3 :
 
 |Objectives|Score allocated|Justification of score|
-|----------|-------------|----------------------|
+|----------|---------------|----------------------|
 |Portability|0||
 |Safety|-9||
 |Aesthetics|0||
