@@ -24,8 +24,8 @@
 |Aesthetics|12|For external look this device seems for good enough campare with detum|
 |Cost|-6|With respect to cost management divice costs highly in market because of its external look|
 |Ease of use|5|this device can launches/ through ball easily|
-|Maintenance|||
-|Space consumed|||
+|Maintenance|6|this machine haven't require more maintenance |
+|Space consumed|-6|this ddevice would consume more space than the detum|
 
 ### Design Idea 2 :
 
