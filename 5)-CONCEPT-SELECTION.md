@@ -32,12 +32,12 @@
 |Objectives|Score alloted|Justification of score|
 |----------|-------------|----------------------|
 |Portability|||
-|Safety|||
-|Aesthetics|||
-|Cost|||
-|Ease of use|||
-|Maintenance|||
-|Space consumed|||
+|Safety|-9||
+|Aesthetics|-6||
+|Cost|7||
+|Ease of use|-5||
+|Maintenance|6||
+|Space consumed|0||
 
 ### Design Idea 3 :
 
