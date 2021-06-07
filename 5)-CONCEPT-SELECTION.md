@@ -31,7 +31,7 @@
 
 |Objectives|Score alloted|Justification of score|
 |----------|-------------|----------------------|
-|Portability|||
+|Portability|0||
 |Safety|-9||
 |Aesthetics|-6||
 |Cost|7||
