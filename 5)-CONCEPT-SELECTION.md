@@ -2,13 +2,13 @@
 
 |OBJECTIVE|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|---------|-------------|-------------|-------------|-------------|
-|Portability|8|-|0|0|DETUM|
-|Safety|9|+|-|-|DETUM|
-|Aesthetics|6|++|-|0|DETUM|
-|Cost|7|-|+|-|DETUM|
-|Ease of use|5|-|-|0|DETUM|
-|Maintenance|6|0|+|+|DETUM|
-|Space consumed|6|-|0|-|DETUM|
+|Portability|8|-|0|0|Datum|
+|Safety|9|+|-|-|Datum|
+|Aesthetics|6|++|-|0|Datum|
+|Cost|7|-|+|-|Datum|
+|Ease of use|5|-|-|0|Datum|
+|Maintenance|6|0|+|+|Datum|
+|Space consumed|6|-|0|-|Datum|
 |Positive[+]score||21|13|6|0|
 |Negative[-]score||-26|-20|-21|0|
 |Total score||-5|-7|-15|0|
@@ -21,11 +21,11 @@
 |----------|-------------|----------------------|
 |Portability|-8|This machine cant be portable as that of datum|
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
-|Aesthetics|12|For external look this device seems for good enough campare with detum|
-|Cost|-6|With respect to cost management divice costs highly in market because of its external look|
-|Ease of use|5|this device can launches/ through ball easily|
-|Maintenance|6|this machine haven't require more maintenance |
-|Space consumed|-6|this ddevice would consume more space than the detum|
+|Aesthetics|12|For external look this device seems for good enough compare with datum|
+|Cost|-6|With respect to cost management device costs highly in market because of its external look|
+|Ease of use|5|This device can launches/ through ball easily|
+|Maintenance|6|This machine haven't require more maintenance |
+|Space consumed|-6|This device would consume more space than the datum|
 
 ### Design Idea 2 :
 
