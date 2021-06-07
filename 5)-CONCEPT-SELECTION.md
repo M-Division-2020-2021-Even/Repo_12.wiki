@@ -21,7 +21,7 @@
 |----------|-------------|----------------------|
 |Portability|-8|This machine cant be portable as that of datum|
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
-|Aesthetics|12|For external look this device seems bit good enough campare to that of detum|
+|Aesthetics|||
 |Cost|||
 |Ease of use|||
 |Maintenance|||
@@ -57,5 +57,5 @@
 
 ## 5.3 SELECTED DESIGN : 
 
-### DESIGN IDEA 4.
+### DESIGN IDEA 4 : Using wheels and motor to launch the cricket ball 
 ![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
