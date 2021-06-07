@@ -65,4 +65,4 @@
 
 ## 5.3 SELECTED DESIGN : 
 
-### DESIGN IDEA 4
+### DESIGN IDEA 4.
