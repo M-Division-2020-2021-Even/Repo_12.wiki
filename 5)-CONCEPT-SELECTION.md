@@ -53,15 +53,7 @@
 
 ### Design Idea 4 :
 
-|Objectives|Score alloted|Justification of score|
-|----------|-------------|----------------------|
-|Portability|||
-|Safety|||
-|Aesthetics|||
-|Cost|||
-|Ease of use|||
-|Maintenance|||
-|Space consumed|||
+### Datum.
 
 ## 5.3 SELECTED DESIGN : 
 
