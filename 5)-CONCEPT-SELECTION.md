@@ -19,8 +19,8 @@
 
 |Objectives|Score alloted|Justification of score|
 |----------|-------------|----------------------|
-|Portability|-8|This machine cant be portable as that of detum|
-|Safety|9|In case of safety factor this machine  with stand safety withought any disturbance|
+|Portability|-8|This machine cant be portable as that of datum|
+|Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
 |Aesthetics|||
 |Cost|||
 |Ease of use|||
@@ -58,3 +58,4 @@
 ## 5.3 SELECTED DESIGN : 
 
 ### DESIGN IDEA 4.
+![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
