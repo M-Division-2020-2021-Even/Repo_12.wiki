@@ -21,7 +21,7 @@
 ![Screenshot (491)](https://user-images.githubusercontent.com/83577917/119966876-617f5a80-bfc9-11eb-912c-c9842fa1ed54.png)
 
 ## 2.4 SUB SYSTEMS IDENTIFIED
-
+|SI.NO| Sub functions|
 |--|-------------|
 |1.| Storing unit|
 |2.| Launching unit|
