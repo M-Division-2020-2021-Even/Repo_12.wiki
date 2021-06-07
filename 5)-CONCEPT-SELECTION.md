@@ -17,7 +17,7 @@
 
 ### Design Idea 1 :
 
-|Objectives|Score alloted|Justification of score|
+|Objectives|Score allocated|Justification of score|
 |----------|-------------|----------------------|
 |Portability|-8|This machine cant be portable as that of datum|
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
@@ -29,7 +29,7 @@
 
 ### Design Idea 2 :
 
-|Objectives|Score alloted|Justification of score|
+|Objectives|Score allocated|Justification of score|
 |----------|-------------|----------------------|
 |Portability|0||
 |Safety|-9||
@@ -41,7 +41,7 @@
 
 ### Design Idea 3 :
 
-|Objectives|Score alloted|Justification of score|
+|Objectives|Score allocated|Justification of score|
 |----------|-------------|----------------------|
 |Portability|0||
 |Safety|-9||
