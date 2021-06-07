@@ -19,8 +19,8 @@
 
 |Objectives|Score alloted|Justification of score|
 |----------|-------------|----------------------|
-|Portability|||
-|Safety|||
+|Portability|-8|This machine cant be portable as that of detum|
+|Safety|9|In case of safety factor this machine  with stand safety withought any disturbance|
 |Aesthetics|||
 |Cost|||
 |Ease of use|||
