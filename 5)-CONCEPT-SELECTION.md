@@ -23,7 +23,7 @@
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
 |Aesthetics|12|For external look this device seems for good enough campare with detum|
 |Cost|-6|With respect to cost management divice costs highly in market because of its external look|
-|Ease of use|||
+|Ease of use|5|this device can launches/ through ball easily|
 |Maintenance|||
 |Space consumed|||
 
