@@ -43,13 +43,13 @@
 
 |Objectives|Score alloted|Justification of score|
 |----------|-------------|----------------------|
-|Portability|||
-|Safety|||
-|Aesthetics|||
-|Cost|||
-|Ease of use|||
-|Maintenance|||
-|Space consumed|||
+|Portability|0||
+|Safety|-9||
+|Aesthetics|0||
+|Cost|-7||
+|Ease of use|0||
+|Maintenance|6||
+|Space consumed|-6||
 
 ### Design Idea 4 :
 
