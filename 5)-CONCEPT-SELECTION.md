@@ -9,9 +9,9 @@
 |Ease of use|5|-|-|0|DETUM|
 |Maintenance|6|0|+|+|DETUM|
 |Space consumed|5|+|0|-|DETUM|
-|Positive[+]score||||||
-|Negative[-]score||||||
-|Total score||||||
+|Positive[+]score||25||||
+|Negative[-]score||-20||||
+|Total score||5||||
 
 ## 5.2 JUSTIFICATIONS :
 
