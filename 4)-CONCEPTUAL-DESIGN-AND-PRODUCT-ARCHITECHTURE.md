@@ -23,7 +23,7 @@
 ## 2.4 SUB SYSTEMS IDENTIFIED
 |**SI.NO**|**SUB SYSTEMS**|
 |--|-------------|
-|1.| Handling unit|
+|1.| Storage unit|
 |2.| Launching unit|
 |3.| Notification unit| 
 
