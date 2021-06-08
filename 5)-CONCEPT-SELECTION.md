@@ -69,7 +69,7 @@
 
 ## 5.4 INTERACTION DETAILS : 
 
-### 5.4.1  Handling unit.
+### 5.4.1   Handling unit.
 
 |**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
@@ -77,7 +77,7 @@
 |Data|||
 |Space|||
 
-### 5.4.2  Launching unit.
+### 5.4.2   Launching unit.
 
 |**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
@@ -85,7 +85,7 @@
 |Data|||
 |Space|||
 
-### 5.4.3  Notofication unit.
+### 5.4.3   Notification unit.
 
 |**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
