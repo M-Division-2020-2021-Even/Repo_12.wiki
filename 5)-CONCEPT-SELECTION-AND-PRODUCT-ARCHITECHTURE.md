@@ -31,25 +31,25 @@
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|||
-|Safety|||
-|Aesthetics|||
-|Cost|||
-|Ease of use|||
-|Maintenance|||
-|Space consumed|||
+|Portability|-2|The machine is not portable as that of datum|
+|Safety|3|the machine safe|
+|Aesthetics|-1|Machine is not aesthetically appealing as compared to datum|
+|Cost|2|The device cost is bearable |
+|Ease of use|-5|Its not so easy to use as compared to datum|
+|Maintenance|2|It is easy to maintain |
+|Space consumed|-5|The space consumed is a little more compared to datum|
 
 ### Design Idea 3 :
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|||
-|Safety|||
-|Aesthetics|||
-|Cost|||
-|Ease of use|||
-|Maintenance|||
-|Space consumed|||
+|Portability|-5|The machine is heavy compared to datum|
+|Safety|2|The machine is safe to use |
+|Aesthetics|-3|The machine is not aesthetic compared to datum|
+|Cost|3|The costs is low|
+|Ease of use|2|The device is easy to use|
+|Maintenance|3|The device is easy to maintain|
+|Space consumed|-1|the space consumed is a bit more compared to datum|
 
 ### Design Idea 4 :
 
