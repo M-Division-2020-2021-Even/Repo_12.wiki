@@ -31,25 +31,25 @@
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|0||
-|Safety|-9||
-|Aesthetics|-6||
-|Cost|7||
-|Ease of use|-5||
-|Maintenance|6||
-|Space consumed|0||
+|Portability|||
+|Safety|||
+|Aesthetics|||
+|Cost|||
+|Ease of use|||
+|Maintenance|||
+|Space consumed|||
 
 ### Design Idea 3 :
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|0||
-|Safety|-9||
-|Aesthetics|0||
-|Cost|-7||
-|Ease of use|0||
-|Maintenance|6||
-|Space consumed|-6||
+|Portability|||
+|Safety|||
+|Aesthetics|||
+|Cost|||
+|Ease of use|||
+|Maintenance|||
+|Space consumed|-||
 
 ### Design Idea 4 :
 
@@ -73,22 +73,22 @@
 
 |**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
-|Material|||
-|Data|||
-|Space|||
+|Material|✔|❌|
+|Data|❌|✔|
+|Space|✔|❌|
 
 ### 5.4.2   Launching unit.
 
-|**Handling unit**|**Launching unit**|**Notification unit**|
+|**Launching unit**|**Handling unit**|**Notification unit**|
 |-------------|--------------|-----------------|
-|Material|||
-|Data|||
-|Space|||
+|Material|✔|❌|
+|Data|❌|✔|
+|Space|✔|✔|
 
 ### 5.4.3   Notification unit.
 
-|**Handling unit**|**Launching unit**|**Notification unit**|
+|**Notification unit**|**Launching unit**|**Handling unit**|
 |-------------|--------------|-----------------|
-|Material|||
-|Data|||
-|Space|||
+|Material|❌|❌|
+|Data|✔|✔|
+|Space|❌|✔|
