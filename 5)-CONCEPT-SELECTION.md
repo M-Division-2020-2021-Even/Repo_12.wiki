@@ -66,3 +66,29 @@
 |1.| Storing unit|
 |2.| Launching unit|
 |3.| Notification unit| 
+
+## 5.4 INTERACTION DETAILS : 
+
+### 5.4.1  Handling unit.
+
+|Handling unit|Launching unit|Notification unit|
+|-------------|--------------|-----------------|
+||||
+||||
+||||
+
+### 5.4.2  Launching unit.
+
+|Launching unit|Handling unit|Notification unit|
+|-------------|--------------|-----------------|
+||||
+||||
+||||
+
+### 5.4.3  Notofication unit.
+
+|Notification unit|Handling unit|Launching unit|
+|-------------|--------------|-----------------|
+||||
+||||
+||||
