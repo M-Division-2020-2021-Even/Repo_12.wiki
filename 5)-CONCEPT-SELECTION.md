@@ -71,24 +71,24 @@
 
 ### 5.4.1  Handling unit.
 
-|Handling unit|Launching unit|Notification unit|
+|**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
-||||
-||||
-||||
+|Material|||
+|Data|||
+|Space|||
 
 ### 5.4.2  Launching unit.
 
-|Launching unit|Handling unit|Notification unit|
+|**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
-||||
-||||
-||||
+|Material|||
+|Data|||
+|Space|||
 
 ### 5.4.3  Notofication unit.
 
-|Notification unit|Handling unit|Launching unit|
+|**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
-||||
-||||
-||||
+|Material|||
+|Data|||
+|Space|||
