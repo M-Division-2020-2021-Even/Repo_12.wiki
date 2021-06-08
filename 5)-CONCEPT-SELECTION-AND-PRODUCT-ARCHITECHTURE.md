@@ -49,7 +49,7 @@
 |Cost|||
 |Ease of use|||
 |Maintenance|||
-|Space consumed|-||
+|Space consumed|||
 
 ### Design Idea 4 :
 
