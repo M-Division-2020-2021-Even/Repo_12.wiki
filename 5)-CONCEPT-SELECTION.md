@@ -59,3 +59,10 @@
 
 ### DESIGN IDEA 4 : Using wheels and motor to launch the cricket ball 
 ![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
+
+## 5.4 SUB SYSTEMS IDENTIFIED
+|**SI.NO**|**SUB FUNCTIONS**|
+|--|-------------|
+|1.| Storing unit|
+|2.| Launching unit|
+|3.| Notification unit| 
