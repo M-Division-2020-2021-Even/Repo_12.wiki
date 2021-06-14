@@ -20,24 +20,24 @@
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
 |Portability|-8|This machine can't be portable as that of datum|
-|Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
-|Aesthetics|12|For external look this device seems for good enough compare with datum|
-|Cost|-6|With respect to cost management device costs highly in market because of its external look|
+|Safety|4|This machine can assure you safety same as that of the datum|
+|Aesthetics|7|For external look this device is good enough when compared with datum|
+|Cost|-6|With respect to cost management device costs high in market because of its external look|
 |Ease of use|5|This device can launches/ through ball easily|
 |Maintenance|6|This machine haven't require more maintenance |
-|Space consumed|-6|This device would consume more space than the datum|
+|Space consumed|-3|This device would consume more space than the datum|
 
 ### Design Idea 2 :
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
 |Portability|-2|The machine is not portable as that of datum|
-|Safety|3|the machine safe|
+|Safety|3|The machine safe|
 |Aesthetics|-1|Machine is not aesthetically appealing as compared to datum|
-|Cost|2|The device cost is bearable |
-|Ease of use|-5|Its not so easy to use as compared to datum|
-|Maintenance|2|It is easy to maintain |
-|Space consumed|-5|The space consumed is a little more compared to datum|
+|Cost|4|The device cost is bearable|
+|Ease of use|-3|Its not so easy to use as compared to datum|
+|Maintenance|2|It is easy to maintain because of its small size|
+|Space consumed|-1|The space consumed is a little more compared to datum|
 
 ### Design Idea 3 :
 
@@ -45,9 +45,9 @@
 |----------|---------------|----------------------|
 |Portability|-5|The machine is heavy compared to datum|
 |Safety|2|The machine is safe to use |
-|Aesthetics|-3|The machine is not aesthetic compared to datum|
-|Cost|3|The costs is low|
-|Ease of use|2|The device is easy to use|
+|Aesthetics|-3|The machine look is not so good as compared to datum|
+|Cost|3|The cost can be managed|
+|Ease of use|1|The device is somewhat complicated to use|
 |Maintenance|3|The device is easy to maintain|
 |Space consumed|-1|the space consumed is a bit more compared to datum|
 
