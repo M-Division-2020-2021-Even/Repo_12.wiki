@@ -32,7 +32,7 @@
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
 |Portability|-2|The machine is not portable as that of datum|
-|Safety|3|The machine safe|
+|Safety|3|The machine's safety factor is good|
 |Aesthetics|-1|Machine is not aesthetically appealing as compared to datum|
 |Cost|4|The device cost is bearable|
 |Ease of use|-3|Its not so easy to use as compared to datum|
