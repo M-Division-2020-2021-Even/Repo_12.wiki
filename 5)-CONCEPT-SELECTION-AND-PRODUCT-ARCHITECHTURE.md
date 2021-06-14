@@ -19,7 +19,7 @@
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|-8|This machine cant be portable as that of datum|
+|Portability|-8|This machine can't be portable as that of datum|
 |Safety|9|In case of safety factor this machine  with stand safety without any disturbance|
 |Aesthetics|12|For external look this device seems for good enough compare with datum|
 |Cost|-6|With respect to cost management device costs highly in market because of its external look|
