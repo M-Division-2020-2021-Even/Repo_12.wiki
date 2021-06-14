@@ -49,7 +49,7 @@
 |Cost|3|The cost can be managed|
 |Ease of use|1|The device is somewhat complicated to use|
 |Maintenance|3|The device is easy to maintain|
-|Space consumed|-1|the space consumed is a bit more compared to datum|
+|Space consumed|-1|The space consumed is a bit more compared to datum|
 
 ### Design Idea 4 :
 
