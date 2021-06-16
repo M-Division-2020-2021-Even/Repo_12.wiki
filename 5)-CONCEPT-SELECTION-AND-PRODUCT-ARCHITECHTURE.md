@@ -19,12 +19,12 @@
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|-8|This machine can't be portable as that of datum|
-|Safety|4|This machine can assure you safety same as that of the datum|
-|Aesthetics|7|For external look this device is good enough when compared with datum|
-|Cost|-6|With respect to cost management device costs high in market because of its external look|
-|Ease of use|5|This device can launches/ through ball easily|
-|Maintenance|6|This machine haven't require more maintenance |
+|Portability|-3|This machine isn't portable as that of datum|
+|Safety|4|This machine can assure you the safety same as that of the datum|
+|Aesthetics|5|For external look, this device is good enough when compared with datum|
+|Cost|-2|With respect to cost management device costs high in market because of its external look|
+|Ease of use|2|This device can launch the ball easily|
+|Maintenance|3|This machine don't require much maintenance |
 |Space consumed|-3|This device would consume more space than the datum|
 
 ### Design Idea 2 :
@@ -43,7 +43,7 @@
 
 |Objectives|Score allocated|Justification of score|
 |----------|---------------|----------------------|
-|Portability|-5|The machine is heavy compared to datum|
+|Portability|-2|The machine is heavy compared to datum|
 |Safety|2|The machine is safe to use |
 |Aesthetics|-3|The machine look is not so good as compared to datum|
 |Cost|3|The cost can be managed|
