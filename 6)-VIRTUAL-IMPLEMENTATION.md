@@ -24,4 +24,4 @@
 
 ## 7) NOTIFICATION UNIT
 
-![](![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123247376-784f9900-d504-11eb-9c83-698a11e7a688.png))
+![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123247376-784f9900-d504-11eb-9c83-698a11e7a688.png)
