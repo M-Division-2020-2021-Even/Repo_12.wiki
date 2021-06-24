@@ -30,7 +30,7 @@
 
 ### 8) BALL HOLDING UNIT
 
-![WhatsApp Image 2021-06-24 at 4 50 21 PM](https://user-images.githubusercontent.com/83577917/123254589-7984c400-d50c-11eb-88d7-c1515185f14e.jpeg)
+![](![Screenshot (1074)](https://user-images.githubusercontent.com/83577917/123255055-0760af00-d50d-11eb-8eff-0484d75ffd61.png))
 
 ## 1.1 FLOW CHARTS 
 
