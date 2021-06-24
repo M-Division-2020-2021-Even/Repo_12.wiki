@@ -1,23 +1,27 @@
-# 1) LAUNCHING UNIT (FRONT VIEW)
+## 1) LAUNCHING UNIT (FRONT VIEW)
 
 ![Screenshot (1067)](https://user-images.githubusercontent.com/83577917/123243528-bd71cc00-d500-11eb-8648-3e1e01ffe3d0.png)
 
-# 2) LAUNCHING UNIT (TOP VIEW)
+## 2) LAUNCHING UNIT (TOP VIEW)
 
 ![Screenshot (1068)](https://user-images.githubusercontent.com/83577917/123243597-c9f62480-d500-11eb-8344-2571d69fdfff.png)
 
-# 3) LAUNCHER
+## 3) LAUNCHER
 
 ![Screenshot (1066)](https://user-images.githubusercontent.com/83577917/123243615-cf536f00-d500-11eb-9ef2-07ca6271202c.png)
 
-# 4) LAUNCHER BASE
+## 4) LAUNCHER BASE
 
 ![Screenshot (1063)](https://user-images.githubusercontent.com/83577917/123243646-d8dcd700-d500-11eb-95ee-27b4077dc243.png)
 
-# 5) LAUNCHER HOLDER
+## 5) LAUNCHER HOLDER
 
 ![Screenshot (1065)](https://user-images.githubusercontent.com/83577917/123243673-df6b4e80-d500-11eb-87ee-89f5e1753fdc.png)
 
-# 6) DC MOTOR
+## 6) DC MOTOR
 
 ![Screenshot (1064)](https://user-images.githubusercontent.com/83577917/123243713-e72af300-d500-11eb-9f48-788001a43779.png)
+
+## 7) NOTIFICATION UNIT
+
+![](![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123247376-784f9900-d504-11eb-9c83-698a11e7a688.png))
