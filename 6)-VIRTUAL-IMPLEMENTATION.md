@@ -26,11 +26,19 @@
 
 ### 7) NOTIFICATION UNIT
 
-![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123247376-784f9900-d504-11eb-9c83-698a11e7a688.png)
+![Screenshot (1078)](https://user-images.githubusercontent.com/83577917/123304881-1b240980-d53d-11eb-8d2c-324920e969da.png)
 
 ### 8) BALL HOLDING UNIT
 
 ![Screenshot (1074)](https://user-images.githubusercontent.com/83577917/123255055-0760af00-d50d-11eb-8eff-0484d75ffd61.png)
+
+### 9) FINAL ASSEMBLY(FRONT VIEW)
+
+(![Screenshot (1076)](https://user-images.githubusercontent.com/83577917/123304842-0cd5ed80-d53d-11eb-97c6-abcd59895805.png)
+
+### 10) FINAL ASSEMBLY(TOP VIEW)
+
+![Screenshot (1077)](https://user-images.githubusercontent.com/83577917/123304857-119aa180-d53d-11eb-9ac7-5b00f38d71ed.png)
 
 ## 1.1 FLOW CHARTS 
 
