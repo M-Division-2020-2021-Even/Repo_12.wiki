@@ -27,3 +27,9 @@
 ### 7) NOTIFICATION UNIT
 
 ![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123247376-784f9900-d504-11eb-9c83-698a11e7a688.png)
+
+## 1.1 FLOW CHARTS 
+
+### 1) NOTIFICATION UNIT
+
+![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123251989-67555680-d509-11eb-8dba-c2db2caca770.png)
