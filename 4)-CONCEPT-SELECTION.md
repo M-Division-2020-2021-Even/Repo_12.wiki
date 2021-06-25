@@ -60,7 +60,7 @@
 ### DESIGN IDEA 4 : Using wheels and motor to launch the cricket ball 
 ![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
 
-## **5.4 PRODUCT ARCHITECTURE**
+## ****5.4 PRODUCT ARCHITECTURE****
 
 ## 5.4.1  SUB SYSTEMS IDENTIFIED
 |**SI.NO**|**SUB SYSTEMS**|
