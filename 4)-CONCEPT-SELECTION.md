@@ -60,16 +60,18 @@
 ### DESIGN IDEA 4 : Using wheels and motor to launch the cricket ball 
 ![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
 
-## 5.4 SUB SYSTEMS IDENTIFIED
+****## 5.4 PRODUCT ARCHITECTURE****
+
+## 5.4.1 SUB SYSTEMS IDENTIFIED
 |**SI.NO**|**SUB SYSTEMS**|
 |--|-------------|
 |1.| Storing unit|
 |2.| Launching unit|
 |3.| Notification unit| 
 
-## 5.4 INTERACTION DETAILS : 
+## 5.4.2 INTERACTION DETAILS : 
 
-### 5.4.1   Handling unit.
+### 1) Handling unit.
 
 |**Handling unit**|**Launching unit**|**Notification unit**|
 |-------------|--------------|-----------------|
@@ -77,7 +79,7 @@
 |Data|❌|✔|
 |Space|✔|❌|
 
-### 5.4.2   Launching unit.
+### 2) Launching unit.
 
 |**Launching unit**|**Handling unit**|**Notification unit**|
 |-------------|--------------|-----------------|
@@ -85,7 +87,7 @@
 |Data|❌|✔|
 |Space|✔|✔|
 
-### 5.4.3   Notification unit.
+### 3) Notification unit.
 
 |**Notification unit**|**Launching unit**|**Handling unit**|
 |-------------|--------------|-----------------|
