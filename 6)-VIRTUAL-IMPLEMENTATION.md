@@ -34,7 +34,7 @@
 
 ### 9) FINAL ASSEMBLY(FRONT VIEW)
 
-(![Screenshot (1076)](https://user-images.githubusercontent.com/83577917/123304842-0cd5ed80-d53d-11eb-97c6-abcd59895805.png)
+![Screenshot (1076)](https://user-images.githubusercontent.com/83577917/123304842-0cd5ed80-d53d-11eb-97c6-abcd59895805.png)
 
 ### 10) FINAL ASSEMBLY(TOP VIEW)
 
