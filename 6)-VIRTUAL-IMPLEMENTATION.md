@@ -66,7 +66,7 @@
 | 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
 | 5.     	| Sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unnit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
-| 7.     	| Storage unit standard 	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
+| 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
 | 8.     	| Speed controller      	|              Regulator             	|                                	| 1                 	                     	| Interface unit  	|
 | 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|                 	|
 | 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
