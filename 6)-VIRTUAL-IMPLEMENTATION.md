@@ -58,10 +58,10 @@
 
 ### Bill of information
 
-| SL.no 	| Part name             	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| Fabricated process  	| Unit            	|
-|-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------	|---------------------	|-----------------	|
-| 1     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	| Cutting and bending 	| handling unit   	|
-| 2     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	| Cutting and bending 	| launching unit  	|
+| SL.NO 	| COMPONENT NAME            	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| SUBSYSTEM           	|
+|-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------		|-----------------	|
+| 1     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	  	| handling unit   	|
+| 2     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	 	| launching unit  	|
 | 3     	| rotator               	|            Rotator plate           	| 10*10*0.5 cm                   	| 1                 	|                     	| launching unit  	|
 | 4     	| actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	|                     	| launching unit  	|
 | 5     	| sensing unit          	|              IR Sensor             	|                                	| 1                 	|                     	| launching unnit 	|
