@@ -44,11 +44,11 @@
 
 ### 1) NOTIFICATION UNIT
 
-![Screenshot (1071)](https://user-images.githubusercontent.com/83577917/123251989-67555680-d509-11eb-8dba-c2db2caca770.png)
+![Screenshot (1098)](https://user-images.githubusercontent.com/83577917/123386118-f028cc80-d5b3-11eb-8c5d-22b719b97bc0.png)
 
 ### 2) LAUNCHING UNIT
 
-![Screenshot (1073)](https://user-images.githubusercontent.com/83577917/123254072-d5028200-d50b-11eb-83e2-eabb804f2b80.png)
+![Screenshot (1097)](https://user-images.githubusercontent.com/83577917/123386098-eacb8200-d5b3-11eb-9a9c-d5e9fad2532f.png)
 
 ## 1.2 CIRCUIT DIAGRAMS
 
