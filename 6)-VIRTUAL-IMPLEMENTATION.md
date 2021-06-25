@@ -60,19 +60,19 @@
 
 | SL.NO 	| COMPONENT NAME            	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| SUBSYSTEM           	|
 |-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------		|-----------------	|
-| 1.     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	  	| handling unit   	|
-| 2.     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	 	| launching unit  	|
-| 3.     	| rotator               	|            Rotator plate           	| 10*10*0.5 cm                   	| 1                 	                     	| launching unit  	|
-| 4.     	| actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| launching unit  	|
-| 5.     	| sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| launching unnit 	|
-| 6.     	| micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| interface unit  	|
-| 7.     	| storage unit standard 	|            Acrylic sheet           	| 30*35                          	| 2-3               	                     	| handling unit   	|
-| 8.     	| speed controller      	|              regulator             	|                                	| 1                 	                     	| interface unit  	|
+| 1.     	| base                  	|            Acrylic sheet           	| 25 * 30 * 1 cm                     	| 1                 	  	| Handling unit   	|
+| 2.     	| launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
+| 3.     	| rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
+| 4.     	| actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
+| 5.     	| sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unnit 	|
+| 6.     	| micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
+| 7.     	| storage unit standard 	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
+| 8.     	| speed controller      	|              Regulator             	|                                	| 1                 	                     	| Interface unit  	|
 | 9.    	| screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|                 	|
 | 10.    	| rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
 | 11.    	| adapter               	|                                    	|                                	| 1                 	                     	|                 	|
-| 12.    	| ball holder           	|                fiber               	|                                	| 1                 	                     	| handling unit   	|
-| 13.    	| actuator              	|             servo motor            	|                                	| 1                 	                     	| launching unit  	|
-| 14.    	| balls                 	| ping pong ball's                   	| 5*5*10 cm                      	| 10                	                     	| launching unit  	|
+| 12.    	| ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
+| 13.    	| actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
+| 14.    	| balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Launching unit  	|
 | 15.    	| power source          	| chargeable batteries               	|                                	| 2                 	                     	|                 	|
-| 16.    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	                     	| launching unit  	|
+| 16.    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	                     	| Launching unit  	|
