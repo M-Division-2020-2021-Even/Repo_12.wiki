@@ -27,15 +27,15 @@
 |2.| Launching unit|
 |3.| Notification unit| 
 
-## 2.5 ESTABLISHING MEANS-MORPHOLOGICAL CHART
+## 2.5 MORPHOLOGICAL CHART
 
 ![Screenshot (514)](https://user-images.githubusercontent.com/83577917/119970709-b1602080-bfcd-11eb-884b-c250b5deae8a.png)										
 
-## 2.6 CONCEPT GENERATION
+## 2.6 GENERATED CONCEPTS
 
 ### 2.6.1 CONCEPT-1
 
- ![WhatsApp Image 2021-05-25 at 1 51 42 PM](https://user-images.githubusercontent.com/83577917/119481686-9fce0d00-bd70-11eb-9b11-8d11f3f800ac.jpeg)
+![WhatsApp Image 2021-05-25 at 1 51 42 PM](https://user-images.githubusercontent.com/83577917/119481686-9fce0d00-bd70-11eb-9b11-8d11f3f800ac.jpeg)
 
 ### 2.6.2 CONCEPT-2
 
