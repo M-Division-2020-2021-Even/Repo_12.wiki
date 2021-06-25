@@ -1,4 +1,4 @@
-## 5.1 PUGH CHART :
+# 5.1 PUGH CHART :
 
 |OBJECTIVE|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|---------|-------------|-------------|-------------|-------------|
@@ -13,7 +13,7 @@
 |Negative[-]score||-26|-20|-21|0|
 |Total score||-5|-7|-15|0|
 
-## 5.2 JUSTIFICATIONS :
+# 5.2 JUSTIFICATIONS :
 
 ### Design Idea 1 :
 
@@ -55,12 +55,12 @@
 
 ### Datum.
 
-## 5.3 SELECTED DESIGN : 
+# 5.3 SELECTED DESIGN : 
 
 ### DESIGN IDEA 4 : Using wheels and motor to launch the cricket ball 
 ![](https://user-images.githubusercontent.com/83577917/119482804-ea9c5480-bd71-11eb-8554-cff54aa0e4b7.jpeg)
 
-## ****5.4 PRODUCT ARCHITECTURE****
+# 5.4 PRODUCT ARCHITECTURE
 
 ## 5.4.1  SUB SYSTEMS IDENTIFIED
 |**SI.NO**|**SUB SYSTEMS**|
