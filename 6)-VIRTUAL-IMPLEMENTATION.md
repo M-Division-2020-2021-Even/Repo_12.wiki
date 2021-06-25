@@ -58,7 +58,7 @@
 
 ### Bill of information
 
-| SL.no 	| Part name             	| material which part  is made up of 	| Specifaction                   	| Quantity required 	| Fabricated process  	| Unit            	|
+| SL.no 	| Part name             	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| Fabricated process  	| Unit            	|
 |-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------	|---------------------	|-----------------	|
 | 1     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	| Cutting and bending 	| handling unit   	|
 | 2     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	| Cutting and bending 	| launching unit  	|
