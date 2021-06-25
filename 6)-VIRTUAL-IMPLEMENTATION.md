@@ -42,11 +42,15 @@
 
 ## 1.1 FLOW CHARTS 
 
-### 1) NOTIFICATION UNIT
+### 1) STORAGE UNIT
+
+![Screenshot (1099)](https://user-images.githubusercontent.com/83577917/123455426-4ec76800-d5ff-11eb-88c5-dbc03cb9b5ee.png)
+
+### 2) NOTIFICATION UNIT
 
 ![Screenshot (1098)](https://user-images.githubusercontent.com/83577917/123386118-f028cc80-d5b3-11eb-8c5d-22b719b97bc0.png)
 
-### 2) LAUNCHING UNIT
+### 3) LAUNCHING UNIT
 
 ![Screenshot (1097)](https://user-images.githubusercontent.com/83577917/123386098-eacb8200-d5b3-11eb-9a9c-d5e9fad2532f.png)
 
