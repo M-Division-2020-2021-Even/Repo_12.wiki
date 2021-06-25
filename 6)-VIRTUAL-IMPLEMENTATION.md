@@ -56,7 +56,7 @@
 
 ![Screenshot (1075)](https://user-images.githubusercontent.com/83577917/123255436-76d69e80-d50d-11eb-941b-ac9dcd8603cc.png)
 
-### Bill of information
+## 1.3 BILL OF MATERIALS 
 
 | SL.NO 	| COMPONENT NAME            	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| SUBSYSTEM           	|
 |-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------		|-----------------	|
@@ -64,7 +64,7 @@
 | 2.     	| Launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
 | 3.     	| Rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
 | 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
-| 5.     	| Sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unnit 	|
+| 5.     	| Sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
 | 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
 | 8.     	| Speed controller      	|              Regulator             	|                                	| 1                 	                     	| Interface unit  	|
