@@ -70,8 +70,7 @@
 | 8.     	| Speed controller      	|              Regulator             	|                                	| 1                 	                     	| Interface unit  	|
 | 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|                 	|
 | 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
-| 11.    	| ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
-| 12.    	| actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
-| 13.    	| balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Launching unit  	|
-| 14.    	| power source          	| chargeable batteries               	|                                	| 2                 	                     	|                 	|
-| 15.    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	                     	| Launching unit  	|
+| 11.    	| Ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
+| 12.    	| Actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
+| 13.    	| Balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Launching unit  	|
+| 14.    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	                     	| Launching unit  	|
