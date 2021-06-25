@@ -58,23 +58,23 @@
 
 ### Bill of information
 
-| SL.no 	| Part name             	| material which part  is made up of 	| Specifaction                   	| Quantity required 	| Fabricated process if needed 	|
-|-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------	|------------------------------	|
-| 1     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	| Cutting and bending          	|
-| 2     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	| Cutting and bending          	|
-| 3     	| rotator               	|            Rotator plate           	| 10*10*0.5 cm                   	| 1                 	|                              	|
-| 4     	| actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	|                              	|
-| 5     	| sensing unit          	|              IR Sensor             	|                                	| 1                 	|                              	|
-| 6     	| micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	|                              	|
-| 7     	| storage unit standard 	|            Acrylic sheet           	| 30*35                          	| 2-3               	|                              	|
-| 8     	| speed controller      	|              regulator             	|                                	| 1                 	|                              	|
-| 9     	| jumper wire           	|   copper with protective  coating  	| male to female  female to male 	| 20                	|                              	|
-| 10    	| single stand wire     	|   copper with protective  coating  	| 12 cm                          	| 10                	|                              	|
-| 11    	| screw                 	|             Mild steel             	| 2 mm                           	| 30                	|                              	|
-| 12    	| rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	|                              	|
-| 13    	| adapter               	|                                    	|                                	| 1                 	|                              	|
-| 14    	| ball holder           	|                fiber               	|                                	| 1                 	|                              	|
-| 15    	| actuator              	|             servo motor            	|                                	| 1                 	|                              	|
-| 16    	| balls                 	| ping pong ball's                   	| 5*5*10 cm                      	| 10                	|                              	|
-| 17    	| power source          	| chargeable batteries               	|                                	| 2                 	|                              	|
-| 18    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	|                              	|
+| SL.no 	| Part name             	| material which part  is made up of 	| Specifaction                   	| Quantity required 	| Fabricated process  	| Unit            	|
+|-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------	|---------------------	|-----------------	|
+| 1     	| base                  	|            Acrylic sheet           	| 25*30*1 cm                     	| 1                 	| Cutting and bending 	| handling unit   	|
+| 2     	| launcher              	|              PVC pipe              	| 20*20*0.5 cm                   	| 1                 	| Cutting and bending 	| launching unit  	|
+| 3     	| rotator               	|            Rotator plate           	| 10*10*0.5 cm                   	| 1                 	|                     	| launching unit  	|
+| 4     	| actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	|                     	| launching unit  	|
+| 5     	| sensing unit          	|              IR Sensor             	|                                	| 1                 	|                     	| launching unnit 	|
+| 6     	| micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	|                     	| interface unit  	|
+| 7     	| storage unit standard 	|            Acrylic sheet           	| 30*35                          	| 2-3               	|                     	| handling unit   	|
+| 8     	| speed controller      	|              regulator             	|                                	| 1                 	|                     	| interface unit  	|
+| 9     	| jumper wire           	|   copper with protective  coating  	| male to female  female to male 	| 20                	|                     	|                 	|
+| 10    	| single stand wire     	|   copper with protective  coating  	| 12 cm                          	| 10                	|                     	|                 	|
+| 11    	| screw                 	|             Mild steel             	| 2 mm                           	| 30                	|                     	|                 	|
+| 12    	| rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	|                     	|                 	|
+| 13    	| adapter               	|                                    	|                                	| 1                 	|                     	|                 	|
+| 14    	| ball holder           	|                fiber               	|                                	| 1                 	|                     	| handling unit   	|
+| 15    	| actuator              	|             servo motor            	|                                	| 1                 	|                     	| launching unit  	|
+| 16    	| balls                 	| ping pong ball's                   	| 5*5*10 cm                      	| 10                	|                     	| launching unit  	|
+| 17    	| power source          	| chargeable batteries               	|                                	| 2                 	|                     	|                 	|
+| 18    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	|                     	| launching unit  	|
