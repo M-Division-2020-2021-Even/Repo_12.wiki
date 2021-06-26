@@ -72,14 +72,14 @@
 | 2.     	| Launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
 | 3.     	| Rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
 | 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
-| 5.     	| Sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unit 	|
+| 5.     	| Sensing unit          	|              IR Sensor             	|          --                      	| 1                 	                     	| Launching unit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
 | 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
-| 8.     	| Led lights      	|              Gallium arsenide (GaAs) and Gallium phosphide (GaP).            	|                                	| 3-4                 	                     	| Interface unit  	|
-| 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|                 	|
-| 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
-| 11.    	| Ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
-| 12.    	| Actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
+| 8.     	| Led lights      	|              Gallium arsenide (GaAs) and Gallium phosphide (GaP).            	|    --                            	| 3-4                 	                     	| Interface unit  	|
+| 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|        --         	|
+| 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|       --          	|
+| 11.    	| Ball holder           	|                Fiber               	|              --                  	| 1                 	                     	| Handling unit   	|   
+| 12.    	| Actuator              	|             Servo motor            	|               --                 	| 1                 	                     	| Launching unit  	|
 | 13.    	| Balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Holding unit  	|
-| 14.    	| Time gap providers                	| Arduino-nano            	|                                	| 1                 	                     	| Handling unit  	|
-|15.            |Varying speed control| DC motor speed control | | 1 | Launching unit|
+| 14.    	| Time gap providers                	| Arduino-nano            	|         --                       	| 1                 	                     	| Handling unit  	|
+|15.            |Varying speed control| DC motor speed control |-- | 1 | Launching unit|
