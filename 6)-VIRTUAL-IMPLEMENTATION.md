@@ -68,7 +68,7 @@
 
 | SL.NO 	| COMPONENT NAME            	| MATERIAL 	| SPECIFICATION                 	| QUANTITY REQUIRED 	| SUBSYSTEM           	|
 |-------	|-----------------------	|------------------------------------	|--------------------------------	|-------------------		|-----------------	|
-| 1.     	| Base                  	|            Acrylic sheet           	| 25 * 30 * 1 cm                     	| 1                 	  	| Handling unit   	|
+| 1.     	| Base                  	|            Acrylic sheet           	| 25 * 30 * 1 cm                     	| 1                 	  	| Launching unit   	|
 | 2.     	| Launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
 | 3.     	| Rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
 | 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
@@ -80,6 +80,6 @@
 | 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
 | 11.    	| Ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
 | 12.    	| Actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
-| 13.    	| Balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Launching unit  	|
+| 13.    	| Balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Holding unit  	|
 | 14.    	| Time gap providers                	| Arduino-nano            	|                                	| 1                 	                     	| Handling unit  	|
 |15.            |Varying speed control| DC motor speed control | | 1 | Launching unit|
