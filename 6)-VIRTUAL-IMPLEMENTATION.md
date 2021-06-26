@@ -62,7 +62,7 @@
 
 ### 1) NOTIFICATION UNIT
 
-
+![Screenshot (1167)](https://user-images.githubusercontent.com/83577917/123508432-14a4a780-d68d-11eb-847e-10376e4839c3.png)
 
 ### 2) HOLDING UNIT
 
@@ -70,6 +70,7 @@
 
 ### 3) LAUNCHING UNIT
 
+![Screenshot (1169)](https://user-images.githubusercontent.com/83577917/123508435-1a01f200-d68d-11eb-94db-214ab72f3825.png)
 
 ## 1.3 BILL OF MATERIALS 
 
