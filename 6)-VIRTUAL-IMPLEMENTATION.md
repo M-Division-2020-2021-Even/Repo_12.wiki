@@ -72,9 +72,9 @@
 | 2.     	| Launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
 | 3.     	| Rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
 | 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 2                 	                     	| Launching unit  	|
-| 5.     	| Sensing unit          	|              IR Sensor             	|          --                      	| 1                 	                     	| Launching unit 	|
+| 5.     	| Sensor          	|              IR Sensor             	|          --                      	| 1-2                 	                     	| Launching unit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
-| 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
+| 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 1               	                     	| Handling unit   	|
 | 8.     	| Led lights      	|              Gallium arsenide (GaAs) and Gallium phosphide (GaP).            	|    --                            	| 3-4                 	                     	| Interface unit  	|
 | 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|        --         	|
 | 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|       --          	|
