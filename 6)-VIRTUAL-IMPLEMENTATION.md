@@ -66,7 +66,7 @@
 
 ### 2) STORAGE UNIT
 
-![](![Screenshot (1170)](https://user-images.githubusercontent.com/83577917/123508535-a14f6580-d68d-11eb-8fa7-4e888ba36044.png))
+![Screenshot (1170)](https://user-images.githubusercontent.com/83577917/123508535-a14f6580-d68d-11eb-8fa7-4e888ba36044.png)
 
 ### 3) LAUNCHING UNIT
 
