@@ -82,4 +82,4 @@
 | 12.    	| Actuator              	|             Servo motor            	|                                	| 1                 	                     	| Launching unit  	|
 | 13.    	| Balls                 	| Cricket Ball                 	| 5 * 5 * 10 cm                      	| 10                	                     	| Launching unit  	|
 | 14.    	| Mosfet                	| Silicon, Semiconductor             	|                                	| 1                 	                     	| Launching unit  	|
-|15.            |Varying speed control| DC motor speed control | 1 | Launching unit|
+|15.            |Varying speed control| DC motor speed control | | 1 | Launching unit|
