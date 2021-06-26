@@ -54,6 +54,10 @@
 
 ![Screenshot (1097)](https://user-images.githubusercontent.com/83577917/123386098-eacb8200-d5b3-11eb-9a9c-d5e9fad2532f.png)
 
+### 4)FINAL SYSTEM FLOWCHART
+
+![Screenshot (1100)](https://user-images.githubusercontent.com/83577917/123497786-020a7e00-d64d-11eb-98d8-9632e63d99d1.png)
+
 ## 1.2 CIRCUIT DIAGRAMS
 
 ### 1) NOTIFICATION UNIT
