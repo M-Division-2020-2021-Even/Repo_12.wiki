@@ -32,11 +32,11 @@
 
 ![Screenshot (1074)](https://user-images.githubusercontent.com/83577917/123255055-0760af00-d50d-11eb-8eff-0484d75ffd61.png)
 
-### 9) FINAL ASSEMBLY(FRONT VIEW)
+### 9) FINAL ASSEMBLY (FRONT VIEW)
 
 ![Screenshot (1076)](https://user-images.githubusercontent.com/83577917/123304842-0cd5ed80-d53d-11eb-97c6-abcd59895805.png)
 
-### 10) FINAL ASSEMBLY(TOP VIEW)
+### 10) FINAL ASSEMBLY (TOP VIEW)
 
 ![Screenshot (1077)](https://user-images.githubusercontent.com/83577917/123304857-119aa180-d53d-11eb-9ac7-5b00f38d71ed.png)
 
