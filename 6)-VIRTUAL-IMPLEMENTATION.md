@@ -62,7 +62,7 @@
 
 ### 1) NOTIFICATION UNIT
 
-![Screenshot (1167)](https://user-images.githubusercontent.com/83577917/123508432-14a4a780-d68d-11eb-847e-10376e4839c3.png)
+![Screenshot (1171)](https://user-images.githubusercontent.com/83577917/123516384-6e22cb80-d6b9-11eb-95fd-b2b0a13f464f.png)
 
 ### 2) STORAGE UNIT
 
@@ -70,7 +70,11 @@
 
 ### 3) LAUNCHING UNIT
 
-![Screenshot (1169)](https://user-images.githubusercontent.com/83577917/123508435-1a01f200-d68d-11eb-94db-214ab72f3825.png)
+![Screenshot (1172)](https://user-images.githubusercontent.com/83577917/123516389-724ee900-d6b9-11eb-887a-56b2ed58f3c4.png)
+
+### 4) FINAL SYSTEM CIRCUIT 
+
+![Screenshot (1173)](https://user-images.githubusercontent.com/83577917/123516393-75e27000-d6b9-11eb-833c-d48d6662f7e5.png)
 
 ## 1.3 BILL OF MATERIALS 
 
