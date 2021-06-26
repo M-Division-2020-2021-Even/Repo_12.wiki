@@ -75,7 +75,7 @@
 | 5.     	| Sensing unit          	|              IR Sensor             	|                                	| 1                 	                     	| Launching unit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
 | 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
-| 8.     	| Speed controller      	|              Regulator             	|                                	| 1                 	                     	| Interface unit  	|
+| 8.     	| Led lights      	|              Gallium arsenide (GaAs) and Gallium phosphide (GaP).            	|                                	| 3-4                 	                     	| Interface unit  	|
 | 9.    	| Screw                 	|             Mild steel             	| 2 mm                           	| 30                	                     	|                 	|
 | 10.    	| Rubber stamps         	|               Polymer              	| 3 mm                           	| 6                 	                     	|                 	|
 | 11.    	| Ball holder           	|                Fiber               	|                                	| 1                 	                     	| Handling unit   	|
