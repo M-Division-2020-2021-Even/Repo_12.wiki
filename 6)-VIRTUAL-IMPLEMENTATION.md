@@ -71,7 +71,7 @@
 | 1.     	| Base                  	|            Acrylic sheet           	| 25 * 30 * 1 cm                     	| 1                 	  	| Launching unit   	|
 | 2.     	| Launcher              	|              PVC pipe              	| 20 * 20 * 0.5 cm                   	| 1                 	 	| Launching unit  	|
 | 3.     	| Rotator               	|            Rotator plate           	| 10 * 10 * 0.5 cm                   	| 1                 	                     	| Launching unit  	|
-| 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 3                 	                     	| Launching unit  	|
+| 4.     	| Actuator              	|              Dc Motor              	| 12v , 15 RPM                   	| 2                 	                     	| Launching unit  	|
 | 5.     	| Sensing unit          	|              IR Sensor             	|          --                      	| 1                 	                     	| Launching unit 	|
 | 6.     	| Micro controller      	|            Arduino board           	| At Mega 2560                   	| 1                 	                     	| Interface unit  	|
 | 7.     	| Storage unit  	|            Acrylic sheet           	| 30 * 35                          	| 2-3               	                     	| Handling unit   	|
