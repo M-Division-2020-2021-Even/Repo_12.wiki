@@ -64,9 +64,9 @@
 
 ![Screenshot (1167)](https://user-images.githubusercontent.com/83577917/123508432-14a4a780-d68d-11eb-847e-10376e4839c3.png)
 
-### 2) HOLDING UNIT
+### 2) STORAGE UNIT
 
-![Screenshot (1166)](https://user-images.githubusercontent.com/83577917/123506370-7232f700-d681-11eb-804c-358c72f1c26a.png)
+![](![Screenshot (1170)](https://user-images.githubusercontent.com/83577917/123508535-a14f6580-d68d-11eb-8fa7-4e888ba36044.png))
 
 ### 3) LAUNCHING UNIT
 
