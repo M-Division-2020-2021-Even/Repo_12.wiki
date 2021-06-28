@@ -1,4 +1,4 @@
-# TEAM.NO - 12
+# TEAM - 12
 
 ## GROUP MEMBERS 
 
