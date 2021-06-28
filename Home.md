@@ -1,1 +1,9 @@
-Welcome to the Repo_12 wiki!
+## GROUP MEMBERS 
+
+|Sl.NO|Student name|Student USN|Roll No|
+|-----|------------|-----------|-------|
+|1|KISHORKUMAR T|01FE20BCS234|1322|
+|2|ATHARV KADOLE|01FE20BCS041|1329|
+|3|CHETAN|01FE20BEC154|1344|
+|4|PRUTHVI|01FE20BEC153|1343|
+
